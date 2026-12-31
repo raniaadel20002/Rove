@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#141c20">
+<title>ROVE Egypt — Go beyond the ordinary.</title>
+<meta name="description" content="Discover Egypt through handpicked experiences, Red Sea adventures and journeys worth remembering.">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="header" id="top">
+  <div class="nav wrap">
+    <a class="logo" href="#top" aria-label="Rove Egypt home"><span class="mark"><i></i><i></i><i></i></span><span>rove<span class="dot">.</span><small>EGYPT</small></span></a>
+    <nav id="navlinks" aria-label="Main navigation"><a href="#types">Tour types</a><a href="#experiences">Experiences</a><a href="#destinations">Destinations</a><a href="#private">Private tours</a><a href="#about">Our story</a></nav>
+    <div class="nav-actions"><button class="iconbutton wishlist" id="savedBtn" aria-label="Saved trips"><span class="icon-heart">♡</span><span id="savedCount" hidden>0</span></button><button class="nav-cta" data-plan>Plan my trip</button><button class="menu iconbutton" id="menu" aria-label="Toggle menu" aria-expanded="false">☰</button></div>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner wrap">
+      <div class="hero-content">
+        <div class="eyebrow hero-eyebrow"><span></span> EXPLORE EGYPT WITH ROVE</div>
+        <h1 id="hero-title">Egypt hits<br><em>different.</em></h1>
+        <p>Dive into turquoise waters, chase desert sunsets and experience a side of Egypt you never knew existed.</p>
+        <a class="btn coral" href="#experiences">Explore experiences</a>
+      </div>
+      <div class="hero-media" role="img" aria-label="A tour boat in the clear turquoise Red Sea"><div class="hero-caption">Red Sea, Egypt</div></div>
+    </div>
+    <div class="hero-bottom wrap">
+      <form id="finder" class="finder">
+        <div class="finder-field"><span class="field-icon">⌖</span><div><label for="where">Where to?</label><select id="where"><option value="all">All destinations</option><option>Hurghada</option><option>El Gouna</option><option>Marsa Alam</option><option>Cairo</option><option>Luxor</option></select></div></div>
+        <div class="finder-field"><span class="field-icon">✧</span><div><label for="what">What to do?</label><select id="what"><option value="all">All experiences</option><optgroup label="Tour types"><option value="type:boat">Boat tours</option><option value="type:culture">Cultural tours</option><option value="type:round">Round trips</option><option value="type:safari">Safari tours</option><option value="type:city">City tours</option><option value="type:transfer">Transfers</option></optgroup><optgroup label="Other interests"><option value="sea">Sea & islands</option><option value="desert">Desert adventures</option><option value="diving">Diving</option><option value="culture">Culture & history</option><option value="private">Private trips</option></optgroup></select></div></div>
+        <div class="finder-field datefield"><span class="field-icon">▦</span><div><label for="when">When?</label><input id="when" type="date" aria-label="Preferred trip date"></div></div>
+        <button type="submit" class="btn dark search-btn"><span>⌕</span> Find my trip</button>
+      </form>
+    </div>
+  </section>
+  <section class="value-strip wrap">
+    <div><strong>Local insight</strong><small>Explore with people who know Egypt.</small></div>
+    <div><strong>Handpicked trips</strong><small>Every experience has a purpose.</small></div>
+    <div><strong>Travel your way</strong><small>Shared adventures or private escapes.</small></div>
+    <div><strong>Real people, real help</strong><small>Support throughout your journey.</small></div>
+  </section>
+  <section class="wrap tour-types" id="types" aria-labelledby="types-title">
+    <div class="types-head"><div><p class="eyebrow"><span></span> TOUR TYPES</p><h2 id="types-title">What's your <em>travel style?</em></h2></div><p>Explore Egypt the way you like to travel.</p></div>
+    <div class="type-grid" aria-label="Browse trips by tour type">
+      <button class="type-card" data-type="boat" aria-pressed="false"><div class="type-visual"><img src="assets/type-boat.webp" alt="" loading="lazy"></div><div class="type-info"><h3>Boat tours</h3><span>Islands & the Red Sea</span></div></button>
+      <button class="type-card" data-type="culture" aria-pressed="false"><div class="type-visual"><img src="assets/type-culture.webp" alt="" loading="lazy"></div><div class="type-info"><h3>Cultural tours</h3><span>Temples & heritage</span></div></button>
+      <button class="type-card" data-type="round" aria-pressed="false"><div class="type-visual"><img src="assets/type-round.webp" alt="" loading="lazy"></div><div class="type-info"><h3>Round trips</h3><span>Multi-day journeys</span></div></button>
+      <button class="type-card" data-type="safari" aria-pressed="false"><div class="type-visual"><img src="assets/type-safari.webp" alt="" loading="lazy"></div><div class="type-info"><h3>Safari tours</h3><span>Desert adventures</span></div></button>
+      <button class="type-card" data-type="city" aria-pressed="false"><div class="type-visual"><img src="assets/type-city.webp" alt="" loading="lazy"></div><div class="type-info"><h3>City tours</h3><span>Local life & sights</span></div></button>
+      <button class="type-card" data-type="transfer" aria-pressed="false"><div class="type-visual"><img src="assets/type-transfer.webp" alt="" loading="lazy"></div><div class="type-info"><h3>Transfers</h3><span>Airport & private rides</span></div></button>
+    </div>
+  </section>
+
+  <section class="section wrap experience" id="experiences">
+    <div class="section-head"><div><p class="eyebrow"><span></span> FEATURED EXPERIENCES</p><h2>Make a day<br><em>worth remembering.</em></h2></div><p>Find your kind of adventure, from a few hours at sea to a full day exploring ancient wonders.</p></div>
+    <div class="filterbar" id="filters" aria-label="Filter experiences">
+      <button class="filter active" data-filter="all">All trips</button><button class="filter" data-filter="sea">Sea & islands</button><button class="filter" data-filter="desert">Desert safari</button><button class="filter" data-filter="diving">Diving</button><button class="filter" data-filter="culture">Culture & history</button><button class="filter" data-filter="private">Private tours</button>
+    </div>
+    <div id="filterStatus" class="filter-status" aria-live="polite"></div>
+    <div class="trip-grid" id="trips"></div>
+    <div class="trip-bottom"><p class="trip-note">Illustrative prices · Confirm with the operator before booking.</p><button id="more" class="btn outline">See all experiences</button></div>
+  </section>
+
+  <section class="destination-section" id="destinations">
+    <div class="wrap section">
+      <div class="section-head"><div><p class="eyebrow"><span></span> DESTINATIONS</p><h2>One country.<br><em>So many worlds.</em></h2></div><p>Coastal cities, islands, desert horizons and ancient wonders. Start with the place that speaks to you.</p></div>
+      <div class="dest-grid">
+        <button class="dest dest-large" data-destination="Hurghada" style="--photo:url(assets/island.webp)"><div><span>RED SEA</span><h3>Hurghada</h3><p>Islands, reefs & desert escapes</p></div><span class="dest-arrow">+</span></button>
+        <button class="dest" data-destination="Cairo" style="--photo:url(assets/cairo.webp)"><div><span>ANCIENT WONDERS</span><h3>Cairo</h3><p>Where history lives</p></div><span class="dest-arrow">+</span></button>
+        <button class="dest" data-destination="Luxor" style="--photo:url(assets/luxor.webp)"><div><span>UPPER EGYPT</span><h3>Luxor</h3><p>Temples & timeless stories</p></div><span class="dest-arrow">+</span></button>
+        <button class="dest" data-destination="El Gouna" style="--photo:url(assets/gouna.webp)"><div><span>THE COAST</span><h3>El Gouna</h3><p>Lagoon life</p></div><span class="dest-arrow">+</span></button>
+        <button class="dest" data-destination="Marsa Alam" style="--photo:url(assets/marsa.webp)"><div><span>WILD BEAUTY</span><h3>Marsa Alam</h3><p>Life beneath the surface</p></div><span class="dest-arrow">+</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="private-band" id="private">
+    <div class="private-photo" role="img" aria-label="Private yacht cruising the clear Red Sea"></div>
+    <div class="private-content"><p class="eyebrow"><span></span> PRIVATE EXPERIENCES</p><h2>No crowds.<br>No rush.<br><em>Just you.</em></h2><p>A secluded sandbank, a yacht for the day or a tailor-made Egyptian itinerary. We'll help turn your idea into an unforgettable journey.</p><button class="btn coral" data-plan>Design your private trip</button></div>
+  </section>
+
+  <section class="section wrap about" id="about">
+    <div class="about-visual"><img src="assets/guide.webp" alt="Local guide with travelers on a boat" loading="lazy"></div>
+    <div class="about-copy"><p class="eyebrow"><span></span> MEET ROVE</p><h2>For the love<br>of <em>the journey.</em></h2><p>We believe the best travel stories come from the things you actually do, the people you meet and the places you didn't expect to find.</p><p>ROVE is built around exploring Egypt with curious minds and open hearts. Our concept puts local knowledge, thoughtful itineraries and flexibility first.</p><div class="about-points"><div><span>✳</span> Small moments, big memories</div><div><span>✳</span> Local-led experiences</div><div><span>✳</span> Freedom to explore at your own pace</div></div><button class="btn outline" data-plan>Talk to a trip planner</button></div>
+  </section>
+
+  <section class="review-section">
+    <div class="wrap section">
+      <div class="review-heading"><p class="eyebrow"><span></span> TRAVELER REVIEWS</p><h2>Good days make<br><em>great stories.</em></h2><p>What a ROVE experience could look like.</p></div>
+      <div class="reviews">
+      <article class="review"><div class="stars">★★★★★</div><blockquote>“A day out on the water, tiny islands and the clearest sea. Exactly the kind of escape we were looking for.”</blockquote><div class="review-meta"><span class="avatar">JM</span><div><b>Julia M.</b><small>Island escape · Example review</small></div></div></article>
+      <article class="review"><div class="stars">★★★★★</div><blockquote>“The desert at sunset was incredible. It felt like a real adventure, not just another stop on a tourist route.”</blockquote><div class="review-meta"><span class="avatar alt">AT</span><div><b>Alex T.</b><small>Desert safari · Example review</small></div></div></article>
+      <article class="review"><div class="stars">★★★★★</div><blockquote>“Having a guide who could bring the temples to life made all the difference. A day we'll always remember.”</blockquote><div class="review-meta"><span class="avatar third">LS</span><div><b>Lea S.</b><small>Luxor discovery · Example review</small></div></div></article>
+      </div>
+      <p class="demo-note">Illustrative testimonials for the homepage concept. Replace with verified customer reviews before launch.</p>
+    </div>
+  </section>
+
+  <section class="section wrap faq" id="faq">
+    <div><p class="eyebrow"><span></span> FREQUENTLY ASKED QUESTIONS</p><h2>Good to <em>know.</em></h2><p>Everything you might want to ask before the adventure begins.</p><button data-plan class="btn outline">Ask us a question</button></div>
+    <div class="accordion">
+      <details open><summary>How do I book a trip?<span></span></summary><p>Choose an experience, select your preferred date and number of guests, then send a booking request. An operator can confirm availability and final pricing before you pay.</p></details>
+      <details><summary>Can I arrange a private experience?<span></span></summary><p>Yes. Use the private-trip planner to tell us where you'd like to go, when you're traveling and what kind of experience you're looking for.</p></details>
+      <details><summary>Is hotel pickup included?<span></span></summary><p>Pickup options depend on the experience and your hotel location. The final itinerary and inclusions are confirmed before booking.</p></details>
+      <details><summary>Can children join the trips?<span></span></summary><p>Many experiences can suit families. Age restrictions and safety requirements vary by activity; ask the operator about your chosen trip.</p></details>
+      <details><summary>What if I need to change my booking?<span></span></summary><p>Booking changes and cancellations depend on the trip's confirmed terms. Contact the operator with your booking details.</p></details>
+      <details><summary>What should I bring?<span></span></summary><p>Pack for the activity and season. A hat, water, sunscreen and appropriate clothing are useful; bring swimwear for sea trips and closed shoes for desert adventures.</p></details>
+    </div>
+  </section>
+
+  <section class="final-cta">
+    <div class="wrap cta-inner"><div><p class="eyebrow"><span></span> START PLANNING</p><h2>Egypt is calling.<br><em>Let's go.</em></h2></div><div><p>Tell us what your perfect Egyptian escape looks like. We'll help you find the experience to match.</p><button class="btn coral" data-plan>Plan my trip</button></div></div>
+  </section>
+</main>
+<footer>
+  <div class="wrap footer-grid">
+    <div><a class="logo footer-logo" href="#top"><span class="mark"><i></i><i></i><i></i></span><span>rove<span class="dot">.</span><small>EGYPT</small></span></a><p>Get out there. Find the unexpected.<br>Make it your story.</p></div>
+    <div><h4>Explore</h4><a href="#types">Tour types</a><a href="#experiences">All experiences</a><a href="#destinations">Destinations</a><a href="#private">Private tours</a></div>
+    <div><h4>Useful links</h4><a href="#about">About ROVE</a><a href="#faq">Frequently asked questions</a><button data-plan>Contact & trip planning</button></div>
+    <div><h4>Based in Egypt</h4><p>Hurghada, Red Sea, Egypt</p><button data-plan class="footer-contact">Let's talk about your trip</button></div>
+  </div>
+  <div class="wrap footer-bottom"><span>© 2026 ROVE Egypt. Website concept.</span><span>Discover more. Travel deeper.</span><a href="#top">Back to top ↑</a></div>
+</footer>
+<dialog id="dialog"><button class="close" aria-label="Close dialog">×</button><div id="dialog-content"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

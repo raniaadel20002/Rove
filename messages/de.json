@@ -1,0 +1,1081 @@
+{
+  "NotFound": {
+    "title": "404",
+    "subtitle": "Seite nicht gefunden",
+    "description": "Hoppla! Die von Ihnen gesuchte Seite existiert nicht, wurde entfernt oder ist vorübergehend nicht verfügbar.",
+    "backToHome": "Zurück zur Startseite"
+  },
+  "Header": {
+    "logoHome": "ROVE Ägypten – Startseite",
+    "openCart": "Warenkorb öffnen",
+    "openSavedTrips": "Gespeicherte Reisen",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "bookNow": "Jetzt buchen",
+    "planMyTrip": "Reise planen",
+    "takeAction": "Jetzt buchen",
+    "menu": "MENU",
+    "location": "Hurghada, Rotes Meer, Ägypten",
+    "topTagline": "Entdecken Sie die Region mit einem lokalen Team",
+    "primaryNavigation": "Hauptnavigation",
+    "mobileNavigation": "Mobile Navigation"
+  },
+  "LocaleSwitcher": {
+    "label": "Sprache ändern",
+    "english": "Englisch",
+    "german": "Deutsch"
+  },
+  "Navigation": {
+    "home": "Startseite",
+    "trips": "Touren",
+    "categories": "Kategorien",
+    "destinations": "Erlebnisse",
+    "blogs": "Blog",
+    "faq": "FAQ",
+    "contact": "Kontakt",
+    "gallery": "Galerie",
+    "about": "Über uns",
+    "allDestinations": "Alle Erlebnisse",
+    "allCategories": "Alle Kategorien"
+  },
+  "Hero": {
+    "ariaLabel": "Ausgewählte Safaris und Reiseerlebnisse in Hurghada",
+    "titlePart1": "Mehr als nur Strand.",
+    "titlePart2": "Entdecke das",
+    "titleHighlight": "Außergewöhnliche.",
+    "description": "Erlebe das Rote Meer, genieße Sonnenuntergänge in der Wüste und entdecke die Wunder des alten Ägyptens. Finde dein nächstes unvergessliches Abenteuer in Hurghada.",
+    "ctaExplore": "Touren entdecken",
+    "ctaWhatsapp": "Per WhatsApp kontaktieren",
+    "eyebrow": "Dein Abenteuer beginnt hier · Ägypten",
+    "ctaSecondary": "Abenteuer finden",
+    "imageAlt": "Ausflugsboot im türkisfarbenen Roten Meer — ROVE Ägypten",
+    "locationBadge": "Orange Bay · Rotes Meer",
+    "finder": {
+      "activityLabel": "Wonach suchst du?",
+      "allExperiences": "Alle Erlebnisse",
+      "destinationLabel": "Wohin möchtest du reisen?",
+      "anyDestination": "Beliebiges Reiseziel",
+      "dateLabel": "Wann möchtest du reisen?",
+      "minPriceLabel": "Mindestpreis",
+      "submit": "Touren finden",
+      "fallbackActivities": {
+        "seaTrips": "Bootsausflüge",
+        "desertSafari": "Wüstensafari",
+        "diving": "Tauchen",
+        "culturalTours": "Kulturreisen",
+        "familyFun": "Familienaktivitäten"
+      }
+    },
+    "highlights": {
+      "rating": {
+        "title": "Top-bewertete Erlebnisse",
+        "description": "Beliebt bei Tausenden von Reisenden"
+      },
+      "price": {
+        "title": "Beste lokale Preise",
+        "description": "Hervorragender Wert, keine versteckten Kosten"
+      },
+      "support": {
+        "title": "Sofortige Buchungshilfe",
+        "description": "Schnell, freundlich und zuverlässig"
+      }
+    }
+  },
+  "Categories": {
+    "subtitle": "NACH KATEGORIE ENTDECKEN",
+    "title": "Finde dein nächstes Abenteuer",
+    "description": "Von aufregenden Wüstensafaris bis hin zu fantastischen Erlebnissen im Roten Meer – entdecke eine große Auswahl an Ausflügen in und um Hurghada.",
+    "loading": "Kategorien werden geladen...",
+    "error": "Kategorien konnten nicht geladen werden",
+    "goTo": "Zu {destination} gehen",
+    "exploreTrips": "Reisen erkunden",
+    "titlePrefix": "Finden Sie Ihr nächstes",
+    "titleHighlight": "Abenteuer",
+    "scrollLeft": "Nach links scrollen",
+    "scrollRight": "Nach rechts scrollen"
+  },
+  "Tours": {
+    "eyebrow": "UNSERE MEISTVERKAUFTEN TOUREN",
+    "titlePrefix": "Finde dein nächstes",
+    "titleHighlight": "unvergessliches Urlaubserlebnis.",
+    "subtitle": "Die am besten bewerteten Erlebnisse, die unsere Gäste lieben.",
+    "title": "Finde dein nächstes unvergessliches Urlaubserlebnis.",
+    "featuredTrip": "Empfohlene Tour",
+    "from": "Ab",
+    "perPerson": "pro Person",
+    "viewMore": "Mehr anzeigen",
+    "loadingFilters": "Filter werden geladen...",
+    "loadingTours": "Touren werden geladen...",
+    "noTours": "Momentan sind keine Touren verfügbar.",
+    "bookNow": "Jetzt buchen",
+    "addToCart": "In den Warenkorb",
+    "checkAvailability": "Verfügbarkeit prüfen und Datum auswählen",
+    "saveTrip": "Tour merken",
+    "unsaveTrip": "Aus gemerkten Touren entfernen",
+    "contactForPrice": "Preis auf Anfrage",
+    "defaultDescription": "Erleben Sie ein unvergessliches Abenteuer mit geführten Ausflügen in Hurghada.",
+    "allTrips": "Alle Touren",
+    "clearFilters": "Filter zurücksetzen",
+    "matchingCount": "{count, plural, one {# passendes Erlebnis} other {# passende Erlebnisse}}",
+    "pricingNote": "Transparente lokale Preise · Sofortige Bestätigung verfügbar."
+  },
+  "PopularDestinations": {
+    "eyebrow": "TOP REISEZIELE",
+    "titlePrefix": "Entdecke fantastische",
+    "titleHighlight": "Orte",
+    "subtitle": "Erkunde die beliebtesten Reiseziele in und um Hurghada.",
+    "title": "Entdecke fantastische Orte",
+    "viewMore": "Mehr anzeigen",
+    "loading": "Beliebte Reiseziele werden geladen...",
+    "exploreTrips": "Reisen erkunden",
+    "viewAll": "Alle Reiseziele",
+    "tripsCount": "{count, plural, one {# Tour} other {# Touren}}"
+  },
+  "Gallery": {
+    "eyebrow": "POSTKARTEN AUS ÄGYPTEN",
+    "titlePrefix": "Erlebe, wie sich Abenteuer",
+    "titleHighlight": "anfühlen.",
+    "subtitle": "Von türkisfarbenen Buchten bis zur goldenen Wüste: Entdecke Ägypten in Momenten, die Fernweh wecken.",
+    "title": "Erlebe, wie sich Abenteuer anfühlen.",
+    "viewMore": "Alle Fotos ansehen",
+    "loading": "Galerie wird geladen...",
+    "chapter": "DAS ROTE MEER",
+    "journalTitle": "Einblicke in unsere Ausflüge",
+    "journalText": "Echte Momente von unseren Ausflügen in Hurghada und Ägypten.",
+    "emptyTitle": "Zurzeit gibt es keine Fotos",
+    "emptyDescription": "Hier erscheinen bald neue Fotos von unseren Ausflügen in Hurghada und am Roten Meer.",
+    "exploreTours": "Ausflüge entdecken",
+    "journalAriaLabel": "Reisefototagebuch",
+    "viewFullImage": "Bild vollständig ansehen",
+    "previousPhotograph": "Vorheriges Foto",
+    "nextPhotograph": "Nächstes Foto",
+    "featuredMoment": "Besonderer Moment",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "viewAllPhotos": "Alle Fotos",
+    "photoAlt": "Ägypten-Reisefoto {id}",
+    "tourInformation": "Fotoinformationen",
+    "closeDialog": "Dialog schließen"
+  },
+  "Blogs": {
+    "eyebrow": "DAS LOKALE REISEJOURNAL",
+    "titlePrefix": "Ein wenig Inspiration",
+    "titleHighlight": "vor der Reise.",
+    "subtitle": "Nützliche Tipps, lokale Einblicke und Reiseideen für deinen nächsten Hurghada-Urlaub.",
+    "title": "Ein wenig Inspiration vor der Reise.",
+    "viewMore": "Mehr anzeigen",
+    "readMore": "Mehr lesen",
+    "error": "Blogs konnten nicht geladen werden. Bitte versuche es später erneut.",
+    "empty": "Lokale Reiseführer & Tipps folgen in Kürze.",
+    "defaultDescription": "Wir stellen Insider-Tipps zu Inseln im Roten Meer, Wüstenrouten und Tempeln zusammen — entdecken Sie in der Zwischenzeit unsere Touren.",
+    "defaultCategory": "Reiseführer"
+  },
+  "FAQ": {
+    "eyebrow": "FAQS",
+    "title": "Bevor es losgeht.",
+    "subtitle": "Hier findest du schnelle Antworten auf die häufigsten Fragen zu unseren Touren und Services.",
+    "empty": "Zurzeit sind keine FAQs verfügbar.",
+    "error": "Die Fragen konnten nicht geladen werden. Bitte versuchen Sie es später erneut.",
+    "ctaButton": "Brauchst du weitere Hilfe?",
+    "viewAll": "Alle FAQs ansehen →",
+    "defaults": {
+      "q1": "Welche Arten von Touren und Aktivitäten bieten Sie in Hurghada an?",
+      "a1": "Wir bieten eine breite Palette an Erlebnissen in Hurghada, darunter Tauchausflüge, Schnorcheltouren, Wüstensafaris, Bootsfahrten, Inselausflüge und viele weitere spannende Aktivitäten.",
+      "q2": "Benötige ich Taucherfahrung, um an einem Tauchausflug teilzunehmen?",
+      "a2": "Nein. Wir bieten Taucherlebnisse für Anfänger und Fortgeschrittene an. Anfänger erhalten eine professionelle Einweisung und Sicherheitsschulung, bevor sie ins Wasser gehen.",
+      "q3": "Was ist in Ihren Wüstensafari-Touren enthalten?",
+      "a3": "Je nach gewählter Safari umfasst das Erlebnis Transfers, Wüstenaktivitäten, den Besuch eines Beduinendorfes, traditionelles Essen und ein spannendes Abenteuer. Die genauen Leistungen sind bei jeder Tour angegeben.",
+      "q4": "Kann ich verschiedene Ausflüge während meines Urlaubs kombinieren?",
+      "a4": "Ja. Ob allein, zu zweit, mit der Familie oder mit Freunden – unser lokales Team hilft dir gerne, die passenden Touren und Ausflüge für deine Urlaubstage zusammenzustellen.",
+      "q5": "Wie kann ich eine Tour in Hurghada buchen?",
+      "a5": "Die Buchung ist einfach. Wählen Sie Ihre Lieblingstour und kontaktieren Sie uns mit Ihrem Wunschdatum und der Teilnehmerzahl. Wir bestätigen die Verfügbarkeit umgehend.",
+      "q6": "Kann ich meine Buchung stornieren oder ändern?",
+      "a6": "Ja, Sie können problemlos stornieren oder umbuchen. Die meisten Touren bieten kostenlose Änderungen bei rechtzeitiger Anfrage. Kontaktieren Sie unser Support-Team rund um die Uhr per WhatsApp."
+    },
+    "titlePrefix": "Bevor es",
+    "titleHighlight": "losgeht."
+  },
+  "FaqPage": {
+    "breadcrumb": {
+      "home": "Startseite",
+      "faq": "FAQs"
+    },
+    "hero": {
+      "eyebrow": "Wichtige Hinweise",
+      "title": "Antworten vor deiner Buchung",
+      "subtitle": "Alle Fakten zu Hotelabholungen, flexiblen Stornierungsbedingungen, Packlisten und dem Ablauf deiner Online-Reservierung."
+    },
+    "list": {
+      "eyebrow": "Hilfreiche Antworten",
+      "title": "Häufige Fragen",
+      "answerCount": "{count, plural, one {# Antwort} other {# Antworten}}"
+    },
+    "search": {
+      "placeholder": "Fragen, Buchungen oder Safaris suchen...",
+      "noResults": "Keine passende Frage gefunden für",
+      "clearSearch": "Suche zurücksetzen"
+    },
+    "support": {
+      "eyebrow": "NOCH FRAGEN?",
+      "title": "Du findest die gesuchte Antwort nicht?",
+      "subtitle": "Unser lokales Reiseteam in Hurghada ist rund um die Uhr per WhatsApp erreichbar und hilft bei individuellen Reiseplänen, Hoteltransfers und Buchungsfragen.",
+      "button": "Per WhatsApp schreiben"
+    }
+  },
+  "Cta": {
+    "title": "Ein Urlaub. Unzählige Abenteuer.",
+    "description": "Finde das Erlebnis, das deinen Urlaub am Roten Meer unvergesslich macht.",
+    "button": "Finde deine Tour",
+    "eyebrow": "Planung starten",
+    "titlePrefix": "Ein Urlaub.",
+    "titleHighlight": "Unzählige Abenteuer."
+  },
+  "Footer": {
+    "eyebrow": "Das Rote Meer ruft",
+    "headline": "Machen wir Ihren Urlaub unvergesslich.",
+    "description": "Entdecken Sie ein Abenteuer ganz nach Ihrem Geschmack – von einem entspannten Inseltag bis zu einem aufregenden Ausflug in die Wüste.",
+    "exploreTours": "Alle Touren entdecken",
+    "explore": "Entdecken",
+    "helpfulLinks": "Nützliche Links",
+    "getInTouch": "Kontakt",
+    "allTours": "Alle Touren",
+    "experiences": "Erlebnisse",
+    "destinations": "Reiseziele",
+    "travelJournal": "Reisejournal",
+    "about": "Über uns",
+    "gallery": "Fotogalerie",
+    "faq": "Häufig gestellte Fragen",
+    "socialAria": "Besuchen Sie uns auf {name}",
+    "madeForTravelers": "Für neugierige Reisende · Hurghada, Ägypten",
+    "companyDescription": "Dein vertrauenswürdiger Reisepartner in Hurghada für Wüstensafaris, Seefahrten, Schnorcheln, Tauchen und unvergessliche Ausflüge in ganz Ägypten.",
+    "quickLinks": "Schnellzugriff",
+    "tripCategories": "Reisekategorien",
+    "contactUs": "Kontaktiere uns",
+    "socialMedia": "Soziale Medien",
+    "address": "Hurghada, Rotes Meer, Ägypten",
+    "chatOnWhatsApp": "Chatte auf WhatsApp",
+    "termsConditions": "AGB",
+    "poweredBy": "Unterstützt von",
+    "allRightsReserved": "Alle Rechte vorbehalten.",
+    "categories": {
+      "desertSafari": "Wüstensafari",
+      "seaTrips": "Bootsausflüge",
+      "snorkeling": "Schnorcheln",
+      "scubaDiving": "Tauchen",
+      "waterSports": "Wassersport",
+      "historicalTours": "Historische Touren"
+    }
+  },
+  "DestinationsPage": {
+    "hero": {
+      "subtitle": "Wähle deinen Ausgangspunkt – von den Riffen vor Hurghada und den Lagunen von El Gouna bis nach Luxor, Assuan und Kairo.",
+      "title": "Reiseziele zwischen Küste & Niltal",
+      "imageAlt": "Blick auf Küstenlagune und Hafen in Ägypten"
+    },
+    "breadcrumb": {
+      "home": "Startseite",
+      "ariaLabel": "Brotkrumennavigation",
+      "destinations": "Erlebnisse"
+    },
+    "empty": "Zurzeit sind keine Reiseziele verfügbar.",
+    "error": "Reiseziele konnten nicht geladen werden. Bitte versuchen Sie es später erneut.",
+    "card": {
+      "trips": "{count} Reisen",
+      "tripsSingular": "{count} Reise",
+      "destinationAlt": "Reiseziel {name}",
+      "exploreTours": "Ausflüge Entdecken"
+    }
+  },
+  "TripsPage": {
+    "metadata": {
+      "title": "Hurghada-Ausflüge und Ägypten-Touren",
+      "description": "Entdecken Sie Touren ab Hurghada: Bootsfahrten am Roten Meer, Wüstensafaris, Schnorcheln, Tauchen und Ausflüge in Ägypten."
+    },
+    "hero": {
+      "subtitle": "Vergleiche Abfahrtszeiten, Gruppengrößen und Endpreise für Bootstouren ab Hurghada, Wüstenfahrten, Tauchgänge und Kulturreisen.",
+      "title": "Alle Ausflüge & Tagestouren entdecken",
+      "imageAlt": "Ausflugsboot über türkisfarbenem Riff am Roten Meer"
+    },
+    "breadcrumb": {
+      "home": "Startseite",
+      "ariaLabel": "Brotkrumennavigation",
+      "explore": "Ausflüge"
+    },
+    "toolbar": {
+      "tripsFound": "{count} Ausflüge gefunden",
+      "tripFound": "{count} Ausflug gefunden",
+      "filter": "Filter",
+      "searchPlaceholder": "Suchen",
+      "searchLabel": "Ausflüge suchen",
+      "clearSearch": "Suche löschen"
+    },
+    "sidebar": {
+      "filterTitle": "Filter",
+      "clearAll": "Alle Filter löschen",
+      "destination": "Reiseziel",
+      "anyDestination": "Beliebiges Reiseziel",
+      "priceRange": "Preisspanne",
+      "min": "Min",
+      "max": "Max",
+      "to": "Bis",
+      "tripsTypes": "Ausflugstypen",
+      "allTrips": "Alle Ausflüge"
+    },
+    "grid": {
+      "error": "Reisen konnten nicht geladen werden. Bitte versuche es später erneut.",
+      "noTripsTitle": "Keine Reisen gefunden",
+      "noTripsDescription": "Passe deine Filter an, um weitere Ergebnisse zu sehen.",
+      "resetFilters": "Filter zurücksetzen"
+    },
+    "mobileFilters": {
+      "title": "Filter",
+      "closeButton": "Filter schließen",
+      "applyButton": "Filter anwenden"
+    },
+    "pagination": {
+      "previous": "Vorherige Seite",
+      "next": "Nächste Seite",
+      "goToPage": "Zu Seite {page}"
+    },
+    "showMore": {
+      "loading": "Lädt...",
+      "button": "Mehr anzeigen"
+    },
+    "bookingModal": {
+      "close": "Verfügbarkeitsfenster schließen",
+      "fromPerPerson": "Ab {price} / Person",
+      "contactUs": "Kontaktieren Sie uns",
+      "selectDepartureDate": "Abreisedatum auswählen",
+      "selectTravelers": "Anzahl der Reisenden auswählen",
+      "maxGuests": "Maximal {count} Gäste",
+      "adults": "Erwachsene",
+      "adultAge": "Ab 12 Jahren",
+      "children": "Kinder",
+      "childAge": "3–11 Jahre",
+      "proceedToCheckout": "Weiter zur Kasse",
+      "addedToCart": "In den Warenkorb gelegt!",
+      "addToCart": "In den Warenkorb",
+      "quantity": {
+        "decrease": "Anzahl verringern",
+        "increase": "Anzahl erhöhen"
+      },
+      "datePicker": {
+        "previousMonth": "Vorheriger Monat",
+        "nextMonth": "Nächster Monat",
+        "dailyDepartures": "Tägliche Abfahrten verfügbar",
+        "departsOn": "Abfahrten am {days}",
+        "selected": "Ausgewählt",
+        "unavailable": "Nicht verfügbar"
+      },
+      "summary": {
+        "title": "Buchungsübersicht",
+        "selectDate": "Bitte wählen Sie ein Datum im Kalender",
+        "adultLine": "Erwachsene: {count} × {price}",
+        "childLine": "Kinder: {count} × {price}",
+        "freeCustom": "Kostenlos / individuell",
+        "totalDue": "Gesamtbetrag",
+        "priceWithContact": "{price} + Kontakt aufnehmen",
+        "taxesFees": "Alle Steuern und Gebühren inbegriffen",
+        "instantConfirmation": "Sofortige Buchungsbestätigung",
+        "freeCancellation": "Kostenlose Stornierung bis 24 Stunden vorher"
+      }
+    },
+    "single": {
+      "metadata": {
+        "fallbackTitle": "Ausflug in Hurghada",
+        "fallbackDescription": "Entdecken Sie Touren und Ausflüge ab Hurghada mit ROVE Ägypten.",
+        "notFoundTitle": "Tour nicht gefunden",
+        "notFoundDescription": "Diese Tour konnte nicht gefunden werden."
+      },
+      "states": {
+        "invalidUrl": "Ungültige Tour-URL",
+        "loading": "Tourdetails werden geladen...",
+        "loadErrorTitle": "Tourdetails konnten nicht geladen werden",
+        "loadErrorDescription": "Bitte überprüfen Sie Ihre Internetverbindung oder versuchen Sie es erneut.",
+        "retry": "Erneut versuchen",
+        "defaultDestination": "Hurghada"
+      },
+      "header": {
+        "ariaLabel": "Brotkrumennavigation",
+        "home": "Startseite",
+        "tours": "Touren",
+        "backToTours": "Zurück zu den Touren"
+      },
+      "title": {
+        "defaultDestination": "Hurghada",
+        "country": "Ägypten",
+        "instantConfirmation": "Sofortige Bestätigung",
+        "removeSaved": "Aus gespeicherten Touren entfernen",
+        "save": "Tour speichern",
+        "saved": "Gespeichert",
+        "reviewCount": "{count, plural, one {# Bewertung} other {# Bewertungen}}",
+        "noReviews": "Noch keine Bewertungen",
+        "freeCancellation": "Kostenlose Stornierung"
+      },
+      "quickInfo": {
+        "defaultDestination": "Hurghada",
+        "country": "Ägypten",
+        "daily": "Täglich",
+        "destination": "Reiseziel",
+        "duration": "Dauer",
+        "tourType": "Tourtyp",
+        "defaultTourType": "Besichtigung und Abenteuer",
+        "availability": "Verfügbarkeit",
+        "title": "Tourdaten und wichtige Informationen"
+      },
+      "bookingCard": {
+        "whatsappMessage": "Hallo {brand}! Ich interessiere mich für die Buchung von „{trip}“. Könnten Sie bitte die Verfügbarkeit und den Preis für mich prüfen?",
+        "startingFrom": "Ab",
+        "contactUs": "Kontaktieren Sie uns",
+        "perPerson": "/ Person",
+        "bestPrice": "Bester Preis",
+        "duration": "Dauer",
+        "adultTicket": "Ticket für Erwachsene",
+        "childTicket": "Kind (3–11 Jahre)",
+        "availability": "Verfügbarkeit",
+        "daily": "Täglich",
+        "daysPerWeek": "{count, plural, one {# Tag pro Woche} other {# Tage pro Woche}}",
+        "checkDatesAndBook": "Datum wählen und buchen",
+        "inquireOnWhatsApp": "Per WhatsApp anfragen",
+        "instantConfirmation": "Sofortige Buchungsbestätigung",
+        "freeCancellation": "Kostenlose Stornierung bis 24 Stunden vorher",
+        "bestPriceGuarantee": "Bestpreisgarantie ohne versteckte Gebühren"
+      },
+      "descriptionTitle": "Über dieses Erlebnis",
+      "highlightsTitle": "Tour-Highlights",
+      "inclusions": {
+        "title": "Inklusive und nicht inklusive",
+        "included": "Im Erlebnis enthalten",
+        "notIncluded": "Nicht enthalten"
+      },
+      "gallery": {
+        "tripPhotoAlt": "Tourfoto",
+        "viewFullscreen": "Vollbild ansehen",
+        "clickToView": "Klicken, um das Bild in der Vollbildansicht zu öffnen",
+        "featuredPhotoAlt": "Ausgewähltes Tourerlebnis",
+        "verifiedExperience": "Geprüftes Erlebnis",
+        "clickToZoom": "Zum Vergrößern klicken",
+        "photoCount": "{count, plural, one {# Foto} other {# Fotos}}",
+        "viewPhoto": "Foto {number} ansehen",
+        "thumbnailAlt": "Tour-Vorschaubild {number}",
+        "more": "weitere"
+      },
+      "reviews": {
+        "title": "Kundenbewertungen",
+        "basedOn": "Basierend auf {count, plural, one {# Bewertung} other {# Bewertungen}}",
+        "emptyTitle": "Für diese Tour gibt es noch keine Bewertungen.",
+        "emptyDescription": "Seien Sie die erste Person, die ihre Erfahrung teilt!"
+      },
+      "reviewForm": {
+        "title": "Teilen Sie Ihre Erfahrung",
+        "description": "Ihre Rückmeldung hilft anderen Reisenden, passende Ausflüge zu finden. Pflichtfelder sind mit",
+        "ratingLabel": "Ihre Gesamtbewertung",
+        "ratingOption": "{rating} von 5 Sternen vergeben",
+        "ratingExcellent": "Ausgezeichnet ({rating}/5)",
+        "ratingVeryGood": "Sehr gut ({rating}/5)",
+        "ratingValue": "{rating}/5",
+        "firstName": "Vorname",
+        "firstNamePlaceholder": "z. B. Alex",
+        "lastName": "Nachname",
+        "lastNamePlaceholder": "z. B. Müller",
+        "email": "E-Mail-Adresse",
+        "emailPlaceholder": "z. B. alex@example.com",
+        "review": "Ihre Bewertung",
+        "reviewPlaceholder": "Was hat Ihnen besonders gefallen – der Guide, die Bootstour oder der Transfer?",
+        "selectRatingError": "Bitte wählen Sie vor dem Absenden eine Sternebewertung aus.",
+        "success": "Vielen Dank! Ihre Bewertung wurde erfolgreich übermittelt.",
+        "submitError": "Bewertung konnte nicht gesendet werden. Bitte überprüfen Sie Ihre Angaben",
+        "submitting": "Bewertung wird gesendet...",
+        "submit": "Bewertung senden"
+      }
+    }
+  },
+  "GalleryPage": {
+    "metadata": {
+      "title": "Fotogalerie aus Hurghada und vom Roten Meer",
+      "description": "Entdecken Sie Fotos von Inseln am Roten Meer, Wüstensafaris und Ausflügen ab Hurghada."
+    },
+    "hero": {
+      "title": "Momente durch die Linse unserer Gäste",
+      "subtitle": "Echte Aufnahmen von Schnorchelstopps im offenen Meer, Sonnenuntergängen über Sanddünen und historischen Tempelhöfen.",
+      "imageAlt": "Echte Ausflugsfotos von Küste und Wüste in Ägypten"
+    },
+    "breadcrumb": {
+      "home": "Startseite",
+      "ariaLabel": "Brotkrumennavigation",
+      "gallery": "Galerie"
+    },
+    "states": {
+      "loading": "Galerie wird geladen...",
+      "error": "Galeriebilder konnten nicht geladen werden.",
+      "empty": "Die Galerie ist derzeit leer.",
+      "emptyDescription": "Hier erscheinen bald neue Fotos von unseren Ausflügen in Hurghada und am Roten Meer.",
+      "exploreTours": "Ausflüge entdecken",
+      "loadingMore": "Weitere Fotos werden geladen..."
+    },
+    "card": {
+      "viewPhotoMoment": "Fotomoment {id} ansehen",
+      "imageAlt": "Ägypten-Reisefoto von {brand}, Nummer {id}",
+      "viewFullPhoto": "Foto vollständig ansehen"
+    },
+    "lightbox": {
+      "dialogLabel": "Fotobetrachter",
+      "close": "Schließen",
+      "previousImage": "Vorheriges Bild",
+      "nextImage": "Nächstes Bild",
+      "imageAlt": "Galeriebild {id}",
+      "zoomHint": "Zum Vergrößern klicken",
+      "imageCounter": "Bild {current} von {total}"
+    }
+  },
+  "BlogsPage": {
+    "metadata": {
+      "title": "Ägypten-Reiseführer und Reisetipps",
+      "description": "Entdecken Sie praktische Reiseführer und lokale Tipps für Hurghada, das Rote Meer und Ägypten."
+    },
+    "hero": {
+      "eyebrow": "Reisejournal",
+      "subtitle": "Praktische Tipps zu Reisezeiten, Saisons und Routen aus unserem Team in Hurghada für noch erlebnisreichere Urlaubstage.",
+      "title": "Reisenotizen & Planungs-Guides",
+      "imageAlt": "ROVE Ägypten Reisejournal und Tipps"
+    },
+    "breadcrumb": {
+      "home": "Startseite",
+      "ariaLabel": "Brotkrumennavigation",
+      "blogs": "Reiseführer"
+    },
+    "search": {
+      "placeholder": "Suchen"
+    },
+    "tags": {
+      "label": "Beliebte Tags:",
+      "all": "Alle",
+      "sea": "Meer",
+      "safari": "Safari",
+      "history": "Geschichte"
+    },
+    "grid": {
+      "error": "Blogs konnten nicht geladen werden. Bitte versuche es später erneut.",
+      "empty": "Zurzeit sind keine Artikel verfügbar.",
+      "seeMore": "Mehr anzeigen",
+      "viewMore": "Mehr Artikel anzeigen"
+    }
+  },
+  "AboutPage": {
+    "metadata": {
+      "title": "Über ROVE Ägypten",
+      "description": "Erfahre mehr über ROVE Ägypten und unsere Touren und Ausflüge ab Hurghada am Roten Meer und in Ägypten."
+    },
+    "hero": {
+      "subtitle": "Unsere Geschichte",
+      "title": "Entdecke Ägypten mit den Menschen, die es am besten kennen.",
+      "imageAlt": "Bootsausflug am Roten Meer in Hurghada",
+      "description": "Von kristallklaren Inseln am Roten Meer über goldene Wüstensafaris bis hin zu antiken Tempeln – ROVE Ägypten vereint Hurghadas unvergesslichste Erlebnisse an einem Ort."
+    },
+    "breadcrumb": {
+      "home": "Startseite",
+      "ariaLabel": "Brotkrumennavigation",
+      "about": "Über uns"
+    },
+    "intro": {
+      "title": "Sorgfältig geplante Tage zwischen Riff, Wüste und Geschichte.",
+      "description": "Mit Sitz in Hurghada organisiert ROVE Ägypten geführte Ausflüge mit geprüften Booten, pünktlicher Hotelabholung und klaren Abläufen passend zu deinem Urlaubstempo."
+    },
+    "company": {
+      "title": "Wer wir sind",
+      "imageAlt": "Lokales Team von ROVE Ägypten bei der Vorbereitung einer Ausfahrt",
+      "imageCaption": "Kleine Gruppen, echtes Ortswissen, kein Rätselraten.",
+      "description": {
+        "part1": "Gelungene Ausflüge hängen von Timing und Details ab: ruhig vor dem großen Trubel ablegen, bei Sonnenuntergang Tee mit Gastgebern teilen und Tempelanlagen mit jemandem entdecken, der Geschichte greifbar macht.",
+        "part2": "Direkt aus Hurghada koordiniert unser Team erfahrene Kapitäne, Fahrer und lizenzierte Ägyptologen – für verlässliche Abläufe von der Abholung bis zur Rückkehr."
+      },
+      "features": {
+        "localKnowledge": {
+          "title": "Team vor Ort",
+          "description": "Geleitet von Spezialisten in Hurghada, die Routen und Boote persönlich prüfen."
+        },
+        "clearPrices": {
+          "title": "Klare Konditionen",
+          "description": "Jedes Angebot nennt Leistungen, Nationalparkgebühren und Preise pro Gast offen."
+        },
+        "easyPlanning": {
+          "title": "Flexible Planung",
+          "description": "Kombiniere Bootstage, Wüstenfahrten und Tagestouren passend zu deinem Aufenthalt."
+        },
+        "personalSupport": {
+          "title": "Direkter Kontakt",
+          "description": "Verlässliche Antworten zu Kinderpreisen, Abholzeiten und Ausrüstung vorab."
+        }
+      },
+      "exploreButton": "Ausflüge ansehen",
+      "contactButton": "Mit uns sprechen"
+    },
+    "mission": {
+      "eyebrow": "Wie wir arbeiten",
+      "title": "Klarheit in jedem Detail",
+      "description": "Verlässliche Ausflüge am Roten Meer und ins Niltal zu organisieren – mit ehrlichen Leistungen, geprüften Partnern und schnellem Service."
+    },
+    "vision": {
+      "eyebrow": "Wohin wir steuern",
+      "title": "Neue Maßstäbe vor Ort",
+      "description": "Die erste Adresse für unabhängige Tagesausflüge an Ägyptens Küste zu sein – mit Gastfreundschaft, Sicherheit und gleichbleibender Qualität."
+    },
+    "offers": {
+      "title": "Drei Wege zum Entdecken",
+      "items": {
+        "seaTrips": {
+          "title": "Riff- & Inselausflüge",
+          "description": "Tagestouren nach Orange Bay, zu den Giftun-Riffen und ruhigen Lagunen inklusive Mittagessen."
+        },
+        "desertSafari": {
+          "title": "Touren in die Ostwüste",
+          "description": "Quad-Fahrten zum Sonnenuntergang, Buggy-Strecken, Beduinencamps und Sternenhimmel."
+        },
+        "historicalTours": {
+          "title": "Kulturerbe im Niltal",
+          "description": "Bequeme Privat- und Kleingruppenfahrten nach Luxor, Karnak und Kairo mit Fachguides."
+        }
+      },
+      "eyebrow": "Ausgewählte Routen"
+    },
+    "cta": {
+      "title": "Bereit für deine Urlaubsplanung?",
+      "description": "Sichere dir Wunschtermine direkt online oder frag unser Team in Hurghada nach Empfehlungen.",
+      "button": "Alle Touren ansehen"
+    }
+  },
+  "ContactPage": {
+    "metadata": {
+      "title": "Kontakt",
+      "description": "Kontaktiere ROVE Ägypten, um eine Wüstensafari, einen Ausflug ans Rote Meer, eine Tauchtour oder einen Tagesausflug ab Hurghada zu planen."
+    },
+    "hero": {
+      "subtitle": "Kontakt aufnehmen",
+      "title": "Lass uns dein nächstes Abenteuer planen",
+      "description": "Ob du deinen Traumurlaub planst, nach der perfekten Tour suchst oder einfach eine Frage hast: Unser Team ist für dich da. Schreib uns, und lass uns gemeinsam unvergessliche Erinnerungen schaffen.",
+      "imageAlt": "Kontakt aufnehmen"
+    },
+    "breadcrumb": {
+      "home": "Startseite",
+      "ariaLabel": "Brotkrumennavigation",
+      "contact": "Kontakt"
+    },
+    "form": {
+      "title": "Plane deinen Ausflug mit uns",
+      "description": "Frag nach Abfahrtszeiten, Hotelabholungen, privaten Charterbooten oder Familientarifen. Sende uns unten deine Nachricht für eine schnelle Antwort auf WhatsApp.",
+      "fields": {
+        "name": {
+          "label": "Vollständiger Name",
+          "placeholder": "Deinen Namen eingeben"
+        },
+        "whatsapp": {
+          "label": "WhatsApp-Nummer",
+          "placeholder": "+20 100 000 0000"
+        },
+        "message": {
+          "label": "Deine Anfrage",
+          "placeholder": "Nenne Reisedaten, Hotelgebiet und gewünschte Ausflüge"
+        }
+      },
+      "submit": "WhatsApp-Chat starten",
+      "whatsappMessage": "Hallo {brand}!\n\nNeue Anfrage über die Website:\n• Name: {name}\n• WhatsApp: {whatsapp}\n• Nachricht: {message}",
+      "eyebrow": "Büro in Hurghada",
+      "unavailableDescription": "Entdecke bevorstehende Ausflüge, vergleiche Tourenzeiten oder lies die wichtigsten Antworten rund um Buchung und Abholung."
+    },
+    "info": {
+      "location": {
+        "label": "Büro in Hurghada",
+        "value": "Hurghada, Rotes Meer, Ägypten"
+      },
+      "phone": {
+        "label": "Telefonisch erreichen"
+      },
+      "whatsapp": {
+        "label": "WhatsApp-Hilfe"
+      },
+      "email": {
+        "label": "Per E-Mail schreiben"
+      }
+    },
+    "map": {
+      "title": "Karte von Hurghada, Rotes Meer, Ägypten",
+      "location": "Hurghada, Rotes Meer, Ägypten"
+    },
+    "social": {
+      "title": "ROVE Ägypten folgen",
+      "links": {
+        "facebook": "Facebook",
+        "instagram": "Instagram",
+        "tiktok": "TikTok",
+        "snapchat": "Snapchat",
+        "x": "X",
+        "tripadvisor": "Tripadvisor",
+        "whatsapp": "WhatsApp"
+      },
+      "titleWithBrand": "{brand} folgen"
+    }
+  },
+  "CartPage": {
+    "metadata": {
+      "title": "Warenkorb",
+      "description": "Überprüfe deine ausgewählten Touren, Reisedaten und den Gesamtpreis."
+    },
+    "breadcrumb": {
+      "ariaLabel": "Brotkrumennavigation",
+      "home": "Startseite",
+      "tours": "Touren",
+      "cart": "Warenkorb ({count})",
+      "addMore": "← Weitere Touren hinzufügen"
+    },
+    "header": {
+      "eyebrow": "Prüfen und bezahlen",
+      "title": "Buchungswarenkorb",
+      "description": "Überprüfe deine ausgewählten Touren vor der Zahlung"
+    },
+    "loading": {
+      "label": "Warenkorb wird geladen"
+    },
+    "item": {
+      "remove": "Entfernen",
+      "removeAria": "{name} aus dem Warenkorb entfernen",
+      "travelers": "{count, plural, one {# Reisender} other {# Reisende}}",
+      "adultCount": "{count, plural, one {# Erwachsener} other {# Erwachsene}}",
+      "childCount": "{count, plural, one {# Kind} other {# Kinder}}",
+      "perPerson": "pro Person",
+      "defaultDestination": "Hurghada",
+      "customPricing": "Preis auf Anfrage",
+      "custom": "auf Anfrage",
+      "priceWithCustom": "{price} + {custom}",
+      "contactUs": "Kontaktiere uns"
+    },
+    "summary": {
+      "title": "Buchungsübersicht",
+      "empty": "Dein Warenkorb ist leer.",
+      "package": "Paket",
+      "adult": "Erwachsener",
+      "child": "Kind",
+      "total": "Gesamt",
+      "removeAria": "{name} aus der Buchungsübersicht entfernen",
+      "checkout": "Weiter zur Kasse →",
+      "itemCount": "{count, plural, one {# Tour} other {# Touren}}",
+      "custom": "auf Anfrage",
+      "priceWithCustom": "{price} + {custom}",
+      "contactUs": "Kontaktiere uns",
+      "taxesIncluded": "Alle lokalen Steuern inklusive",
+      "continueExploring": "← Weitere Touren entdecken",
+      "trust": {
+        "instantConfirmation": "Sofortige Buchungsbestätigung",
+        "freeCancellation": "Kostenlose Stornierung bis 24 Stunden vorher",
+        "secureCheckout": "Sicherer, verschlüsselter Bezahlvorgang"
+      }
+    },
+    "empty": {
+      "title": "Ihr Warenkorb ist derzeit leer",
+      "description": "Sieht so aus, als hätten Sie noch keine Reisen hinzugefügt. Entdecken Sie unsere neuesten Angebote und beginnen Sie mit der Planung Ihres nächsten Abenteuers!",
+      "button": "Reisen entdecken"
+    }
+  },
+  "CheckoutPage": {
+    "empty": {
+      "title": "Dein Warenkorb ist leer",
+      "description": "Bitte gehe zurück und wähle eine Reise aus, die du buchen möchtest.",
+      "cta": "Reisen entdecken"
+    },
+    "form": {
+      "billing": {
+        "title": "Rechnungsdetails",
+        "fields": {
+          "firstName": {
+            "label": "Vorname *",
+            "placeholder": "Vorname"
+          },
+          "lastName": {
+            "label": "Nachname *",
+            "placeholder": "Nachname"
+          },
+          "nationality": {
+            "label": "Nationalität *",
+            "placeholder": "Nationalität auswählen (z. B. EG, US, GB)"
+          },
+          "email": {
+            "label": "E-Mail-Adresse *",
+            "placeholder": "E-Mail-Adresse"
+          },
+          "phone": {
+            "label": "Telefonnummer *",
+            "placeholder": "Telefonnummer"
+          },
+          "hotelName": {
+            "label": "Hotelname (Optional)",
+            "placeholder": "Hotelname"
+          },
+          "roomNo": {
+            "label": "Zimmernummer (Optional)",
+            "placeholder": "Zimmernummer"
+          }
+        }
+      },
+      "coupon": {
+        "title": "Gutschein",
+        "placeholder": "Gutscheinnummer eingeben",
+        "apply": "Anwenden",
+        "applying": "Wird angewendet...",
+        "success": "Gutschein angewendet! Du sparst {amount}",
+        "invalid": "Ungültiger Gutscheincode"
+      },
+      "payment": {
+        "title": "Zahlungsmethode",
+        "bookNowPayLater": "Jetzt buchen, später bezahlen"
+      },
+      "submit": {
+        "confirm": "Buchung bestätigen",
+        "confirming": "Wird bestätigt...",
+        "error": "Die Buchung konnte nicht bestätigt werden. Bitte versuche es erneut."
+      },
+      "nationalityFallback": "Nicht angegeben"
+    },
+    "summary": {
+      "empty": "Dein Warenkorb ist leer.",
+      "title": "Reisedetails",
+      "travelerCount": "Anzahl der Reisenden:",
+      "package": "Paket",
+      "travelers": "Reisende:",
+      "adult": "Erwachsener",
+      "child": "Kind",
+      "subtotal": "Zwischensumme:",
+      "discount": "Rabatt:",
+      "total": "Gesamt:"
+    }
+  },
+  "CheckoutSuccessPage": {
+    "imageAlt": "Buchung erfolgreich",
+    "title": "Buchung erfolgreich erstellt!",
+    "description": "Vielen Dank, dass du dich für uns entschieden hast. Wir haben deine Buchungsdetails erhalten und melden uns in Kürze bei dir.",
+    "backHome": "Zurück zur Startseite"
+  },
+  "BlogDetail": {
+    "breadcrumb": {
+      "home": "Startseite",
+      "blogs": "Blog",
+      "details": "Blog-Details"
+    },
+    "meta": {
+      "minRead": "Min. Lesezeit",
+      "publishedOn": "Veröffentlicht am"
+    },
+    "toc": {
+      "title": "Inhaltsverzeichnis",
+      "intro": "Einleitung"
+    },
+    "recent": {
+      "title": "Neueste Artikel"
+    },
+    "share": {
+      "title": "Diesen Artikel teilen",
+      "shareArticle": "Diesen Artikel teilen:",
+      "copyLink": "Link kopieren",
+      "copied": "Kopiert!",
+      "backToBlogs": "Zurück zu allen Artikeln"
+    },
+    "cta": {
+      "title": "Planen Sie Ihre Reise mit Einheimischen",
+      "subtitle": "Benötigen Sie Hilfe bei der Planung Ihres Ägypten-Abenteuers? Schreiben Sie uns jederzeit.",
+      "whatsapp": "Über WhatsApp schreiben",
+      "button": "Per WhatsApp schreiben"
+    },
+    "related": {
+      "title": "Das könnte dir auch gefallen",
+      "viewAll": "Alle Artikel ansehen"
+    },
+    "error": {
+      "title": "Artikel konnte nicht geladen werden",
+      "back": "Zurück zu allen Artikeln"
+    }
+  },
+  "SavedTripsPage": {
+    "breadcrumb": {
+      "home": "Startseite",
+      "savedTrips": "Gespeicherte Touren"
+    },
+    "hero": {
+      "eyebrow": "Persönliche Auswahl",
+      "title": "Deine gespeicherten Favoriten",
+      "subtitle": "Sieh dir vorgemerkte Ausflüge in Ruhe an, vergleiche Konditionen direkt miteinander und buche, sobald dein Datum feststeht."
+    },
+    "actions": {
+      "savedCount": "{count, plural, =1 {1 gespeicherte Tour} other {# gespeicherte Touren}}",
+      "clearAll": "Alle entfernen",
+      "exploreMore": "Weitere Touren entdecken"
+    },
+    "empty": {
+      "title": "Noch keine Touren gespeichert",
+      "description": "Tippe beim Stöbern auf das Herz einer Tour, um sie hier zu speichern und später einfach zu vergleichen und zu buchen.",
+      "button": "Alle Touren entdecken"
+    }
+  },
+  "Reviews": {
+    "eyebrow": "Erlebnisse unserer Gäste",
+    "title": "Geschichten unserer Reisenden.",
+    "shareButton": "Erzähl von deinem Erlebnis",
+    "subtitle": "Echte Rückmeldungen von Gästen zu ihren Erlebnissen am Roten Meer.",
+    "empty": "Noch keine Bewertungen — teilen Sie als Erster Ihre Erfahrung!",
+    "verifiedGuest": "Verifizierter Gast",
+    "titlePrefix": "Geschichten unserer",
+    "titleHighlight": "Reisenden.",
+    "seeAll": "Alle Bewertungen ansehen",
+    "showFewer": "Weniger Bewertungen"
+  },
+  "HomeAbout": {
+    "eyebrow": "Über ROVE",
+    "titlePrefix": "Mehr als eine Tour.",
+    "titleHighlight": "Es ist dein Urlaub.",
+    "p1": "Wir bringen die beliebtesten Erlebnisse in Hurghada an einem Ort zusammen — von türkisfarbenen Riffen im Roten Meer bis zu goldenen Wüstenpfaden und antiken Tempeln.",
+    "p2": "Unser lokales Team in Hurghada kennt jedes Riff, jede Wüstenroute und jede Sehenswürdigkeit persönlich — mit transparenten Preisen und echter Betreuung.",
+    "point1": "Kleine Momente, große Erinnerungen am Roten Meer",
+    "point2": "Lokal geführte Erlebnisse in Hurghada & Ägypten",
+    "point3": "Freiheit, in deinem eigenen Tempo zu entdecken",
+    "cta": "Unsere Geschichte entdecken"
+  },
+  "RoveHome": {
+    "hero": {
+      "ariaLabel": "Entdecke Ägypten mit ROVE",
+      "eyebrow": "ENTDECKE ÄGYPTEN MIT ROVE",
+      "titleLine1": "Ägypten wirkt",
+      "titleHighlight": "anders.",
+      "description": "Tauche in türkisfarbenes Wasser ein, erlebe Sonnenuntergänge in der Wüste und entdecke eine Seite Ägyptens, die du noch nicht kanntest.",
+      "cta": "Erlebnisse entdecken",
+      "caption": "Rotes Meer, Ägypten",
+      "imageAlt": "Ein Ausflugsboot im klaren türkisfarbenen Roten Meer"
+    },
+    "finder": {
+      "whereLabel": "Wohin?",
+      "allDestinations": "Alle Reiseziele",
+      "whatLabel": "Was tun?",
+      "allExperiences": "Alle Erlebnisse",
+      "whenLabel": "Wann?",
+      "whenAria": "Bevorzugtes Reisedatum",
+      "submit": "Reise finden"
+    },
+    "valueStrip": {
+      "item1Title": "Lokales Wissen",
+      "item1Desc": "Entdecke das Land mit Menschen, die Ägypten kennen.",
+      "item2Title": "Handverlesene Touren",
+      "item2Desc": "Jedes Erlebnis hat einen echten Mehrwert.",
+      "item3Title": "Reisen nach deinem Stil",
+      "item3Desc": "Inselausflüge, Wüstensafaris oder Kulturrouten.",
+      "item4Title": "Echte Menschen, echte Hilfe",
+      "item4Desc": "Unterstützung während deiner gesamten Reise."
+    },
+    "types": {
+      "eyebrow": "TOURARTEN",
+      "titlePrefix": "Was ist dein",
+      "titleHighlight": "Reisestil?",
+      "subtitle": "Entdecke Ägypten so, wie du am liebsten reist.",
+      "cardSubtitle": "Erlebnisse entdecken"
+    },
+    "experiences": {
+      "eyebrow": "AUSGEWÄHLTE ERLEBNISSE",
+      "titleLine1": "Mach den Tag",
+      "titleHighlight": "unvergesslich.",
+      "subtitle": "Finde dein Abenteuer – von ein paar Stunden auf See bis zu einem ganzen Tag voller antiker Wunder.",
+      "allTrips": "Alle Touren",
+      "matchingCount": "{count, plural, one {# passendes Erlebnis} other {# passende Erlebnisse}}",
+      "clearFilters": "Filter zurücksetzen",
+      "from": "Ab",
+      "perPerson": "Person",
+      "viewTrip": "Tour ansehen",
+      "note": "Richtpreise · Bitte vor der Buchung mit dem Anbieter bestätigen.",
+      "seeAll": "Alle Erlebnisse ansehen",
+      "showFewer": "Weniger Erlebnisse anzeigen",
+      "noTrips": "Keine Touren passen zu dieser Auswahl. Probiere ein anderes Reiseziel oder Erlebnis.",
+      "resetFilters": "Filter zurücksetzen"
+    },
+    "destinations": {
+      "eyebrow": "REISEZIELE",
+      "titleLine1": "Ein Land.",
+      "titleHighlight": "So viele Welten.",
+      "subtitle": "Küstenstädte, Inseln, Wüstenhorizonte und antike Wunder. Beginne mit dem Ort, der dich anspricht.",
+      "defaultRegion": "ÄGYPTEN",
+      "tripsCount": "{count, plural, one {# Tour} other {# Touren}}",
+      "exploreCard": "Touren entdecken"
+    },
+    "toursBand": {
+      "eyebrow": "BELIEBTE AUSFLÜGE",
+      "titleLine1": "Tage auf See.",
+      "titleLine2": "Wüstenpfade.",
+      "titleHighlight": "Echt erlebt.",
+      "description": "Fahre zu farbenfrohen Riffen im Roten Meer, entdecke antike Tempel und erlebe goldene Dünen – mit regelmäßigen Abfahrten, klaren Preisen und lokalen Guides.",
+      "cta": "Alle Touren entdecken",
+      "imageAlt": "Ausflugsboot vor einer Sandbank im Roten Meer bei Hurghada"
+    },
+    "about": {
+      "eyebrow": "ÜBER ROVE",
+      "titleLine1": "Aus Liebe",
+      "titlePrefix2": "zur",
+      "titleHighlight": "Reise.",
+      "p1": "Wir glauben, dass die besten Reisegeschichten aus dem entstehen, was man wirklich erlebt, den Menschen, die man trifft, und unerwarteten Orten.",
+      "p2": "ROVE steht dafür, Ägypten neugierig und mit offenem Herzen zu entdecken – mit lokalem Wissen, durchdachten Routen und voller Flexibilität.",
+      "point1": "Kleine Momente, große Erinnerungen",
+      "point2": "Lokal geführte Erlebnisse",
+      "point3": "Freiheit im eigenen Tempo",
+      "cta": "Mit Reiseplaner sprechen",
+      "imageAlt": "Lokaler Guide mit Reisenden auf einem Boot"
+    },
+    "reviews": {
+      "eyebrow": "BEWERTUNGEN",
+      "titleLine1": "Gute Tage werden zu",
+      "titleHighlight": "großen Geschichten.",
+      "subtitle": "Wie sich ein ROVE-Erlebnis anfühlen kann.",
+      "shareButton": "Bewertung schreiben",
+      "seeAll": "Alle Bewertungen ansehen",
+      "showFewer": "Weniger Bewertungen",
+      "verifiedGuest": "Verifizierter Gast",
+      "empty": "Noch keine Bewertungen — teilen Sie als Erster Ihre Erfahrung!"
+    },
+    "faq": {
+      "eyebrow": "HÄUFIGE FRAGEN",
+      "titlePrefix": "Gut zu",
+      "titleHighlight": "wissen.",
+      "subtitle": "Alles, was du vor Beginn des Abenteuers wissen möchtest.",
+      "cta": "Frage stellen"
+    },
+    "finalCta": {
+      "eyebrow": "JETZT PLANEN",
+      "titleLine1": "Ägypten ruft.",
+      "titleHighlight": "Los geht’s.",
+      "description": "Erzähl uns, wie dein perfekter Urlaub in Ägypten aussieht. Wir finden das passende Erlebnis dazu.",
+      "cta": "Reise planen"
+    },
+    "nav": {
+      "tourTypes": "Tourarten",
+      "experiences": "Erlebnisse",
+      "destinations": "Reiseziele",
+      "tours": "Touren",
+      "ourStory": "Unsere Geschichte",
+      "allTours": "Alle Touren",
+      "travelGuide": "Reiseführer",
+      "gallery": "Galerie",
+      "contact": "Kontakt",
+      "cta": "Reise planen"
+    },
+    "footer": {
+      "taglineLine1": "Geh hinaus. Entdecke das Unerwartete.",
+      "taglineLine2": "Mach es zu deiner Geschichte.",
+      "exploreTitle": "Entdecken",
+      "tourTypes": "Tourarten",
+      "allExperiences": "Alle Erlebnisse",
+      "destinations": "Reiseziele",
+      "tours": "Touren",
+      "usefulTitle": "Nützliche Links",
+      "aboutLink": "Über ROVE",
+      "faqLink": "Häufige Fragen",
+      "contactLink": "Kontakt & Reiseplanung",
+      "travelGuide": "Reiseführer",
+      "gallery": "Fotogalerie",
+      "basedTitle": "Ansässig in Ägypten",
+      "talkCta": "Sprechen wir über deine Reise",
+      "subline": "Mehr entdecken. Tiefer reisen.",
+      "backToTop": "Nach oben ↑"
+    }
+  }
+}

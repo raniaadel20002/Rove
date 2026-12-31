@@ -1,0 +1,25 @@
+"use client";
+
+import Link from "next/link";
+import { useTranslations } from "next-intl";
+
+export function Breadcrumb() {
+  const t = useTranslations("GalleryPage.breadcrumb");
+  
+  return (
+    <nav className="bg-white py-4">
+      <div className="mx-auto w-full px-5 text-center md:px-8 lg:max-w-[1400px] lg:px-10">
+        <div className="flex items-center justify-center gap-2 text-sm">
+          <Link
+            href="/"
+            className="text-[#6B7280] transition-colors hover:text-[#003A5A]"
+          >
+            {t("home")}
+          </Link>
+          <span className="text-[#6B7280]">&gt;</span>
+          <span className="font-semibold text-[#003A5A]">{t("gallery")}</span>
+        </div>
+      </div>
+    </nav>
+  );
+}

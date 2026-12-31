@@ -1,0 +1,94 @@
+[
+  {
+    "key": "site.brand.name",
+    "value": "ROVE Egypt"
+  },
+  {
+    "key": "site.brand.tagline",
+    "value": "EGYPT"
+  },
+  {
+    "key": "site.contact.whatsappNumber",
+    "value": ""
+  },
+  {
+    "key": "site.contact.phones.primary",
+    "value": ""
+  },
+  {
+    "key": "site.contact.phones.primaryDisplay",
+    "value": ""
+  },
+  {
+    "key": "site.contact.phones.secondary",
+    "value": ""
+  },
+  {
+    "key": "site.contact.phones.secondaryDisplay",
+    "value": ""
+  },
+  {
+    "key": "site.contact.emails.primary",
+    "value": ""
+  },
+  {
+    "key": "site.contact.emails.secondary",
+    "value": ""
+  },
+  {
+    "key": "site.contact.address.street",
+    "value": ""
+  },
+  {
+    "key": "site.contact.address.city",
+    "value": "Hurghada"
+  },
+  {
+    "key": "site.contact.address.region",
+    "value": "Red Sea"
+  },
+  {
+    "key": "site.contact.address.country",
+    "value": "Egypt"
+  },
+  {
+    "key": "site.contact.address.countryCode",
+    "value": "EG"
+  },
+  {
+    "key": "site.contact.address.full",
+    "value": "Hurghada, Red Sea, Egypt"
+  },
+  {
+    "key": "site.contact.mapsUrl",
+    "value": ""
+  },
+  {
+    "key": "site.contact.geo.latitude",
+    "value": ""
+  },
+  {
+    "key": "site.contact.geo.longitude",
+    "value": ""
+  },
+  {
+    "key": "site.social.facebookUrl",
+    "value": ""
+  },
+  {
+    "key": "site.social.instagramUrl",
+    "value": ""
+  },
+  {
+    "key": "site.social.tiktokUrl",
+    "value": ""
+  },
+  {
+    "key": "site.social.snapchatUrl",
+    "value": ""
+  },
+  {
+    "key": "site.social.tripAdvisorUrl",
+    "value": ""
+  }
+]
