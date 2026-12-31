@@ -49,7 +49,7 @@ export function BookingSummary({
             src={primaryImage?.imageUrl}
             alt={trip.name}
             fill
-            className="object-cover"
+            className="object-cover object-center"
             sizes="56px"
           />
         </div>

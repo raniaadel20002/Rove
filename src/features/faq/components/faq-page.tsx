@@ -1,9 +1,10 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
+
+import { AppImage } from "@/src/shared/components/app-image";
 import { ChevronDown, ChevronRight, Search, X } from "lucide-react";
 import { useTranslations } from "next-intl";
 
@@ -67,7 +68,7 @@ export function FaqPage() {
   return (
     <div className="min-h-screen bg-white text-[#182321]">
       <section className="relative flex min-h-[360px] w-full items-center overflow-hidden bg-[#182321] sm:min-h-[420px] lg:min-h-[470px]">
-        <Image
+        <AppImage
           src="/images/rove/hero-v2.webp"
           alt={tHomeHero("imageAlt")}
           fill

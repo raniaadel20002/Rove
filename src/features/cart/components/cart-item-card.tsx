@@ -56,7 +56,7 @@ export function CartItemCard({ item, onRemove }: CartItemCardProps) {
           src={primaryImage?.imageUrl}
           alt={item.trip.name}
           fill
-          className="object-cover transition-transform duration-500 group-hover:scale-105"
+          className="object-cover object-center"
           sizes="(max-width: 640px) 100vw, 224px"
         />
       </Link>

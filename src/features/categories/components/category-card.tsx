@@ -30,7 +30,7 @@ export function CategoryCard({
           unoptimized
           draggable={false}
           sizes="(max-width: 580px) 50vw, (max-width: 880px) 33vw, 17vw"
-          className="object-cover select-none"
+          className="object-cover object-center select-none"
         />
       </div>
 

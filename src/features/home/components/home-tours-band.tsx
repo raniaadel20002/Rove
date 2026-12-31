@@ -18,7 +18,7 @@ export function HomeToursBand() {
             alt={t("imageAlt")}
             fill
             sizes="(max-width: 580px) 100vw, 55vw"
-            className="object-cover"
+            className="object-cover object-center"
           />
         </div>
 

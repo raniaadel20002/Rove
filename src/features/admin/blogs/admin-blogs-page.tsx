@@ -318,7 +318,7 @@ function BlogThumb({ blog }: { blog: Blog }) {
     <div className="relative h-14 w-20 shrink-0 overflow-hidden rounded-lg bg-slate-100">
       <AppImage
         alt={`${blog.title} blog`}
-        className="size-full object-cover"
+        className="size-full object-cover object-center"
         fill
         src={imageUrl}
         unoptimized
@@ -612,7 +612,7 @@ function BlogFormFields({
               {blogImageUrl ? (
                 <AppImage
                   alt={`${blog?.title ?? "Blog"} current`}
-                  className="size-full object-cover"
+                  className="size-full object-contain"
                   fill
                   sizes="280px"
                   src={blogImageUrl}
@@ -815,7 +815,7 @@ function SectionEditor({
           {imageUrl ? (
             <AppImage
               alt={`${section.title || "Section"} current`}
-              className="size-full object-cover"
+              className="size-full object-contain"
               fill
               sizes="180px"
               src={imageUrl}

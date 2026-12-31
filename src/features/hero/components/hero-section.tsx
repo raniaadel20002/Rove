@@ -230,8 +230,8 @@ export function HeroSection({
           <AnimatePresence mode="wait">
             <motion.div
               key={activeSlide.id}
-              initial={shouldReduceMotion ? false : { opacity: 0.4, scale: 1.02 }}
-              animate={{ opacity: 1, scale: 1 }}
+              initial={shouldReduceMotion ? false : { opacity: 0.4 }}
+              animate={{ opacity: 1 }}
               exit={shouldReduceMotion ? undefined : { opacity: 0.4 }}
               transition={{ duration: 0.45, ease: "easeOut" }}
               className="absolute inset-0"

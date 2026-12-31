@@ -468,11 +468,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.4s;
-}
-
-.typeCard:hover .typeVisual img {
-  transform: scale(1.05);
+  object-position: center;
 }
 
 .typeInfo {
@@ -523,9 +519,11 @@
 .filterbar {
   display: flex;
   gap: 8px;
+  max-width: 100%;
   overflow-x: auto;
   padding: 4px 0 18px;
   scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
 }
 
 .filter {
@@ -590,6 +588,8 @@
   background: var(--dark);
   box-shadow: 0 1px 0 #fff3;
   isolation: isolate;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .tripPhoto {
@@ -599,16 +599,13 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .tripImg {
   object-fit: cover;
-  object-position: center 34%;
-  transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
-}
-
-.tripCard:hover .tripImg {
-  transform: scale(1.05);
+  object-position: center 35%;
 }
 
 .tripShade {
@@ -712,6 +709,8 @@
   font-weight: 700;
   align-items: center;
   line-height: 1.25;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .tripMeta i {
@@ -723,11 +722,11 @@
 }
 
 .tripBody h3 {
-  font-size: clamp(1.7rem, 2.25vw, 2.25rem);
+  font-size: clamp(1.25rem, 1.5vw, 1.5rem);
   margin: 10px 0 8px;
-  letter-spacing: -0.034em;
-  line-height: 1.1;
-  text-wrap: balance;
+  letter-spacing: -0.025em;
+  line-height: 1.22;
+  overflow-wrap: anywhere;
 }
 
 .tripBody p {
@@ -741,9 +740,10 @@
   pointer-events: auto;
   border-top: 1px solid #ffffff36;
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  gap: 12px;
+  gap: 10px 12px;
   margin-top: 15px;
   padding-top: 15px;
 }
@@ -773,6 +773,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
+  flex-shrink: 0;
 }
 
 .cartActionBtn {
@@ -1073,8 +1074,30 @@
 
 .reviews {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
+}
+
+.reviewsSingle {
+  grid-template-columns: minmax(0, 680px);
+  justify-content: center;
+}
+
+.reviewsTwoCols {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.reviewsFive {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+.reviewsFive > * {
+  grid-column: span 2;
+}
+
+.reviewsFive > :nth-child(4),
+.reviewsFive > :nth-child(5) {
+  grid-column: span 3;
 }
 
 .review {
@@ -1084,6 +1107,8 @@
   padding: 27px;
   display: flex;
   flex-direction: column;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .stars {
@@ -1101,12 +1126,17 @@
   flex: 1;
   font-weight: 700;
   color: var(--ink);
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .reviewMeta {
   display: flex;
   gap: 10px;
   align-items: center;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .avatar {
@@ -1368,7 +1398,7 @@
   }
 
   .tripBody h3 {
-    font-size: 1.85rem;
+    font-size: 1.25rem;
   }
 
   .tripBody p {
@@ -1525,7 +1555,7 @@
   }
 
   .tripBody h3 {
-    font-size: 2rem;
+    font-size: 1.3rem;
   }
 
   .sectionHeadLead {
@@ -1573,7 +1603,31 @@
 
   .reviews {
     grid-template-columns: 1fr;
-    gap: 12px;
+    gap: 14px;
+  }
+
+  .reviewsTwoCols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .reviewsEvenCols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .reviewsFive {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .reviewsFive > * {
+    grid-column: span 1;
+  }
+
+  .reviewsFive > :nth-child(4) {
+    grid-column: span 1;
+  }
+
+  .reviewsFive > :nth-child(5) {
+    grid-column: span 2;
   }
 
   .review {
@@ -1828,7 +1882,7 @@
   }
 
   .tripBody h3 {
-    font-size: 2rem;
+    font-size: 1.3rem;
   }
 
   .tripBody p {
@@ -1933,6 +1987,21 @@
     font-size: 18px;
   }
 
+  .reviews,
+  .reviewsSingle,
+  .reviewsTwoCols,
+  .reviewsEvenCols,
+  .reviewsFive {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .reviewsFive > *,
+  .reviewsFive > :nth-child(4),
+  .reviewsFive > :nth-child(5) {
+    grid-column: span 1;
+  }
+
   .faq {
     display: block;
   }
@@ -1978,7 +2047,7 @@
   }
 
   .tripBody h3 {
-    font-size: 1.75rem;
+    font-size: 1.18rem;
   }
 
   .price small {

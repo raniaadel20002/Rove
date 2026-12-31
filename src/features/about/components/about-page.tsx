@@ -1,8 +1,9 @@
 "use client";
 
-import Image from "next/image";
 import { motion, type Variants, useReducedMotion } from "framer-motion";
 import { useTranslations } from "next-intl";
+
+import { AppImage } from "@/src/shared/components/app-image";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -90,7 +91,7 @@ export function AboutPage() {
     <div className="bg-white text-[#182321]">
       {/* ─── 1. Full-Width Cover Heritage Hero ─── */}
       <section className="relative flex min-h-[360px] w-full items-center overflow-hidden bg-[#182321] sm:min-h-[420px] lg:min-h-[470px]">
-        <Image
+        <AppImage
           src="/images/rove/heroes/hero-about.webp"
           alt={t("hero.imageAlt")}
           fill
@@ -199,12 +200,12 @@ export function AboutPage() {
             {/* Dual Frame Editorial Collage */}
             <div className="relative grid grid-cols-1 gap-4 sm:grid-cols-[1.25fr_0.75fr] sm:items-end">
               <div className="relative h-[300px] overflow-hidden rounded-[24px] bg-[#192a27] sm:h-[420px]">
-                <Image
+                <AppImage
                   src="/images/rove/guide.webp"
                   alt={t("company.imageAlt")}
                   fill
                   sizes="(max-width: 1024px) 100vw, 45vw"
-                  className="object-cover"
+                  className="object-cover object-center"
                 />
                 <div
                   aria-hidden="true"
@@ -217,12 +218,12 @@ export function AboutPage() {
               </div>
 
               <div className="relative hidden h-[300px] overflow-hidden rounded-[24px] bg-[#eef3ef] sm:block sm:mb-8">
-                <Image
+                <AppImage
                   src="/images/rove/gouna.webp"
                   alt={t("offers.items.seaTrips.title")}
                   fill
                   sizes="25vw"
-                  className="object-cover"
+                  className="object-cover object-center"
                 />
               </div>
             </div>

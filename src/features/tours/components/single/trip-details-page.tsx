@@ -50,10 +50,13 @@ export function TripDetailsPage({ slug, initialTrip }: TripDetailsPageProps) {
     tripId as number,
     initialTrip ?? undefined
   );
-  
-  const { data: reviews = [] } = useTripReviewsQuery(
-    tripId as number
-  );
+
+  const {
+    data: reviews = [],
+    isLoading: isReviewsLoading,
+    isError: isReviewsError,
+    refetch: refetchReviews,
+  } = useTripReviewsQuery(tripId as number);
 
   useEffect(() => {
     if (trip && trip.name && tripId) {
@@ -94,8 +97,8 @@ export function TripDetailsPage({ slug, initialTrip }: TripDetailsPageProps) {
       <div className="flex min-h-[50vh] flex-col items-center justify-center gap-4 bg-white px-4 text-center">
         <p className="text-xl font-bold text-[var(--color-deep-ocean)]">{t("loadErrorTitle")}</p>
         <p className="text-sm text-[var(--color-muted)]">{t("loadErrorDescription")}</p>
-        <button 
-          onClick={() => window.location.reload()} 
+        <button
+          onClick={() => window.location.reload()}
           className="cursor-pointer rounded-full bg-[var(--color-ocean)] px-6 py-2.5 text-sm font-bold text-white shadow-md transition-colors hover:bg-[var(--color-ocean-hover)]"
         >
           {t("retry")}
@@ -163,7 +166,13 @@ export function TripDetailsPage({ slug, initialTrip }: TripDetailsPageProps) {
             )}
 
             <ScrollReveal>
-              <TripReviews tripId={trip.id} reviews={reviews} />
+              <TripReviews
+                tripId={trip.id}
+                reviews={reviews}
+                isLoading={isReviewsLoading}
+                isError={isReviewsError}
+                onRetry={() => void refetchReviews()}
+              />
             </ScrollReveal>
           </div>
 

@@ -85,7 +85,7 @@ export function TourCard({ trip }: TourCardProps) {
 
   return (
     <>
-      <article className="group relative flex flex-col h-full w-full cursor-pointer overflow-hidden rounded-[22px] border border-[#e1e6e3] bg-white transition-all duration-200 hover:shadow-[0_12px_30px_rgba(24,35,33,0.08)] hover:-translate-y-[3px]">
+      <article className="group relative flex h-full w-full min-w-0 cursor-pointer flex-col overflow-hidden rounded-[22px] border border-[#e1e6e3] bg-white transition-all duration-200 hover:-translate-y-[3px] hover:shadow-[0_12px_30px_rgba(24,35,33,0.08)]">
         <Link
           href={tripUrl}
           onClick={seedTripCache}
@@ -102,7 +102,7 @@ export function TourCard({ trip }: TourCardProps) {
             fill
             unoptimized
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-            className="object-cover transition-transform duration-500 group-hover:scale-105"
+            className="object-cover object-center"
           />
 
           {/* Top-left Pill Tag */}
@@ -132,12 +132,12 @@ export function TourCard({ trip }: TourCardProps) {
         </div>
 
         {/* Content Area (.tourbody) */}
-        <div className="flex flex-1 flex-col p-[19px] lg:p-[23px]">
+        <div className="flex min-w-0 flex-1 flex-col p-[19px] lg:p-[23px]">
           {/* Metadata Row */}
           {(destinationName || trip.durationValue > 0) && (
-            <div className="mb-2 flex items-center gap-3 text-[13px] text-[#626d6b]">
+            <div className="mb-2 flex min-w-0 items-center gap-3 text-[13px] text-[#626d6b]">
               {destinationName && (
-                <div className="flex items-center gap-1.5 truncate">
+                <div className="flex min-w-0 items-center gap-1.5">
                   <MapPin className="size-3.5 shrink-0 text-[#0b695d]" />
                   <span className="truncate">{destinationName}</span>
                 </div>
@@ -154,22 +154,22 @@ export function TourCard({ trip }: TourCardProps) {
           )}
 
           {/* Trip Title */}
-          <h3 className="font-heading mb-2.5 text-[20px] lg:text-[23px] font-extrabold leading-[1.3] tracking-[-0.025em] text-[#182321] line-clamp-2 group-hover:text-[#0b695d] transition-colors">
+          <h3 className="font-heading mb-2 text-[17px] lg:text-[19px] font-extrabold leading-[1.32] tracking-[-0.02em] text-[#182321] line-clamp-2 break-words [overflow-wrap:anywhere] group-hover:text-[#0b695d] transition-colors">
             {trip.name}
           </h3>
 
           {/* Description snippet */}
-          <p className="mb-5 text-sm leading-relaxed text-[#626d6b] line-clamp-2">
+          <p className="mb-5 text-sm leading-relaxed text-[#626d6b] line-clamp-2 break-words [overflow-wrap:anywhere]">
             {cleanDescription || t("defaultDescription")}
           </p>
 
           {/* Bottom Row */}
-          <div className="mt-auto flex items-end justify-between gap-2 border-t border-[#e1e6e3] pt-5">
-            <div>
+          <div className="mt-auto flex flex-wrap items-end justify-between gap-x-3 gap-y-3 border-t border-[#e1e6e3] pt-5">
+            <div className="min-w-0">
               <small className="block text-[11px] leading-[1.4] text-[#626d6b]">
                 {t("from")}
               </small>
-              <div className="flex items-baseline gap-1">
+              <div className="flex flex-wrap items-baseline gap-x-1">
                 {formattedPrice ? (
                   <>
                     <strong className="font-heading text-[26px] lg:text-[31px] font-extrabold leading-[1.1] tracking-[-0.05em] text-[#0b695d]">
@@ -187,7 +187,7 @@ export function TourCard({ trip }: TourCardProps) {
               </div>
             </div>
 
-            <div className="relative z-20 flex items-center gap-2">
+            <div className="relative z-20 flex shrink-0 items-center gap-2">
               {/* Add to Cart Icon Button */}
               <button
                 type="button"
@@ -211,7 +211,7 @@ export function TourCard({ trip }: TourCardProps) {
                 href={tripUrl}
                 onClick={seedTripCache}
                 onMouseEnter={seedTripCache}
-                className="inline-flex min-h-[42px] items-center gap-1.5 rounded-full bg-[#d4f83f] px-4 sm:px-[18px] py-2.5 text-xs sm:text-sm font-bold text-[#182321] transition-all duration-200 hover:bg-[#c4ee1e] active:scale-95 cursor-pointer"
+                className="inline-flex min-h-[42px] shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-[#d4f83f] px-4 sm:px-[18px] py-2.5 text-xs sm:text-sm font-bold text-[#182321] transition-all duration-200 hover:bg-[#c4ee1e] active:scale-95 cursor-pointer"
               >
                 <span>{t("bookNow")}</span>
                 <span className="text-base leading-none" aria-hidden="true">→</span>

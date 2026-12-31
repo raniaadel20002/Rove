@@ -185,7 +185,7 @@ export function AdminTripTypesPage() {
                       <div className="relative h-18 w-28 shrink-0 overflow-hidden rounded-xl border border-black/10 bg-slate-100 shadow-xs">
                         <AppImage
                           alt={tripType.name}
-                          className="size-full object-cover transition-transform duration-300 hover:scale-105"
+                          className="size-full object-cover object-center"
                           fill
                           src={getImageUrl(tripType.imageUrl)}
                           unoptimized
@@ -423,7 +423,7 @@ function TripTypeFormFields({
                 <img
                   src={lang.flagUrl}
                   alt={lang.label}
-                  className="h-3.5 w-5 rounded-[2px] object-cover shadow-2xs"
+                  className="h-3.5 w-5 rounded-[2px] object-contain shadow-2xs"
                 />
                 <span>
                   {lang.displayCode} · {lang.label}
@@ -469,7 +469,7 @@ function TripTypeFormFields({
               {previewSrc ? (
                 <AppImage
                   alt={`${names.en || tripType?.name || "Trip type"} preview`}
-                  className="size-full object-cover"
+                  className="size-full object-contain"
                   fill
                   sizes="144px"
                   src={previewSrc}

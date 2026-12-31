@@ -1,8 +1,9 @@
 "use client";
 
-import Image from "next/image";
 import { motion, type Variants, useReducedMotion } from "framer-motion";
 import { useTranslations } from "next-intl";
+
+import { AppImage } from "@/src/shared/components/app-image";
 
 const containerVariants: Variants = {
   hidden: { opacity: 0 },
@@ -25,7 +26,7 @@ export function ContactHero() {
 
   return (
     <section className="relative flex min-h-[360px] w-full items-center overflow-hidden bg-[#182321] sm:min-h-[420px] lg:min-h-[470px]">
-      <Image
+      <AppImage
         src="/images/rove/heroes/hero-contact.webp"
         alt={t("imageAlt")}
         fill

@@ -44,7 +44,7 @@ export function RecentPosts({ blogs, currentBlogId }: RecentPostsProps) {
                 alt={blog.title}
                 fill
                 fallbackLogoClassName="!h-auto !w-[65%] !max-h-none"
-                className="object-cover transition-transform duration-300 group-hover:scale-105"
+                className="object-cover object-center"
                 sizes="80px"
               />
             </div>

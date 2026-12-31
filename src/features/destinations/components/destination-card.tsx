@@ -36,7 +36,7 @@ export function DestinationCard({
             ? "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
             : "(max-width: 640px) 50vw, 25vw"
         }
-        className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.045]"
+        className="object-cover object-center"
       />
 
       {/* Bottom ROVE gradient overlay */}

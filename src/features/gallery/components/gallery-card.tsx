@@ -40,7 +40,7 @@ export function GalleryCard({ image, onExpand }: GalleryCardProps) {
               : t("viewPhotoMoment", { id: image.id })
           }
           fill
-          className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.045]"
+          className="object-cover object-center"
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
         />
 

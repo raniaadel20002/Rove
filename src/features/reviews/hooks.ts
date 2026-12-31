@@ -1,7 +1,7 @@
 "use client";
 
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { getPublicReviews, submitReview } from "./api";
+import { getAllPublicReviews, getPublicReviews, submitReview } from "./api";
 import type { SubmitReviewFormValues } from "./types";
 
 const reviewsQueryKey = ["public", "reviews-project"] as const;
@@ -19,6 +19,16 @@ export function usePublicReviewsQuery(
     enabled,
     retry: 1,
     staleTime: 60000, // 1 minute
+  });
+}
+
+export function useAllPublicReviewsQuery(enabled: boolean = true) {
+  return useQuery({
+    queryKey: [...reviewsQueryKey, "all"],
+    queryFn: () => getAllPublicReviews(),
+    enabled,
+    retry: 1,
+    staleTime: 60000,
   });
 }
 

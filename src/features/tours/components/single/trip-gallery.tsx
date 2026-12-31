@@ -56,7 +56,7 @@ export function TripGallery({ images }: TripGalleryProps) {
             alt={t("tripPhotoAlt")}
             fill
             priority
-            className="object-cover object-[center_60%] transition-transform duration-700 group-hover:scale-105"
+            className="object-cover object-center"
             sizes="(max-width: 1440px) 100vw, 1440px"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent pointer-events-none" />
@@ -97,7 +97,7 @@ export function TripGallery({ images }: TripGalleryProps) {
             alt={t("featuredPhotoAlt")}
             fill
             priority
-            className="object-cover object-[center_60%] transition-all duration-500 group-hover:scale-105"
+            className="object-cover object-center"
             sizes="(max-width: 1024px) 100vw, 68vw"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent pointer-events-none" />
@@ -148,7 +148,7 @@ export function TripGallery({ images }: TripGalleryProps) {
                   src={img.imageUrl}
                   alt={t("thumbnailAlt", { number: index + 1 })}
                   fill
-                  className="object-cover object-[center_60%] transition-transform duration-500 group-hover:scale-110"
+                  className="object-cover object-center"
                   sizes="(max-width: 1024px) 25vw, 15vw"
                 />
                 <div

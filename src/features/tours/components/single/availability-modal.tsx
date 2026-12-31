@@ -119,7 +119,7 @@ function AvailabilityModalContent({
                 src={primaryImage?.imageUrl}
                 alt={trip.name}
                 fill
-                className="object-cover"
+                className="object-cover object-center"
                 sizes="48px"
               />
             </div>

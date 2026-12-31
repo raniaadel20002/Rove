@@ -79,7 +79,7 @@ export function CheckoutSummary({
                   src={primaryImage?.imageUrl}
                   alt={item.trip.name}
                   fill
-                  className="object-cover"
+                  className="object-cover object-center"
                   sizes="56px"
                 />
               </div>

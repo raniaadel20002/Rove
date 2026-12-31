@@ -341,7 +341,7 @@ function DestinationThumb({ destination }: { destination: Destination }) {
     <div className="relative size-14 shrink-0 overflow-hidden rounded-lg border border-black/10 bg-slate-100">
       <AppImage
         alt={`${destination.name} destination`}
-        className="size-full object-cover"
+        className="size-full object-cover object-center"
         fill
         src={imageUrl}
         unoptimized
@@ -583,7 +583,7 @@ function DestinationFormFields({
                   <img
                     src={lang.flagUrl}
                     alt={lang.label}
-                    className="h-3.5 w-5 rounded-[2px] object-cover shadow-2xs"
+                    className="h-3.5 w-5 rounded-[2px] object-contain shadow-2xs"
                   />
                   <span>
                     {lang.displayCode} · {lang.label}
@@ -630,7 +630,7 @@ function DestinationFormFields({
                   {imagePreviewUrl ? (
                     <AppImage
                       alt="Selected destination preview"
-                      className="size-full object-cover"
+                      className="size-full object-contain"
                       fill
                       sizes="144px"
                       src={imagePreviewUrl}
@@ -660,7 +660,7 @@ function DestinationFormFields({
                   {imageUrl ? (
                     <AppImage
                       alt={`${destination?.name ?? "Destination"} current`}
-                      className="size-full object-cover"
+                      className="size-full object-contain"
                       fill
                       sizes="144px"
                       src={imageUrl}

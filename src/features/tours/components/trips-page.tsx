@@ -8,7 +8,8 @@ import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 
 import { RevealOnView } from "@/src/components/reveal-on-view";
 import { useDestinationsQuery } from "@/src/features/categories/api/get-destinations";
-import { useTripsQuery } from "@/src/features/tours/api/get-trips";
+import { useAllTripsQuery } from "@/src/features/tours/api/get-trips";
+import { getPaginationItems } from "@/src/shared/utils/pagination";
 import { TripsBreadcrumb } from "./trips-breadcrumb";
 import { TripsGrid } from "./trips-grid";
 import { TripsHero } from "./trips-hero";
@@ -137,13 +138,12 @@ export function TripsPage() {
     data,
     isLoading,
     error,
-  } = useTripsQuery({
+  } = useAllTripsQuery({
     destinationId: filters.destinationId,
     minPrice: filters.minPrice,
     maxPrice: filters.maxPrice,
     typeId: filters.typeId,
     searchItem: filters.searchItem,
-    pageSize: 50,
   });
 
   const trips = (data || []).filter((trip) =>
@@ -154,7 +154,12 @@ export function TripsPage() {
       : true,
   );
   const totalPages = Math.ceil(trips.length / 9);
-  const paginatedTrips = trips.slice((currentPage - 1) * 9, currentPage * 9);
+  const safeCurrentPage = totalPages > 0 ? Math.min(currentPage, totalPages) : 1;
+  const paginatedTrips = trips.slice(
+    (safeCurrentPage - 1) * 9,
+    safeCurrentPage * 9,
+  );
+  const paginationItems = getPaginationItems(safeCurrentPage, totalPages);
 
   const clearFilters = () => {
     setFilters({});
@@ -233,7 +238,7 @@ export function TripsPage() {
           </AnimatePresence>
 
           {/* Main Grid Content */}
-          <div className="w-full lg:flex-1">
+          <div className="w-full min-w-0 lg:flex-1">
             <RevealOnView direction="right" delay={0.04}>
               <TripsToolbar
                 searchItem={searchInput}
@@ -251,52 +256,66 @@ export function TripsPage() {
             {/* Pagination */}
             {!isLoading && !error && trips.length > 0 && totalPages > 1 && (
               <RevealOnView delay={0.06}>
-                <div className="mt-12 flex items-center justify-center gap-2 pt-6">
+                <nav
+                  aria-label="Pagination"
+                  className="mt-12 flex flex-wrap items-center justify-center gap-2 pt-6"
+                >
                   <button
+                    type="button"
                     onClick={() => {
                       setCurrentPage((p) => Math.max(1, p - 1));
                       window.scrollTo({ top: 380, behavior: "smooth" });
                     }}
                     aria-label={t("pagination.previous")}
-                    disabled={currentPage === 1}
-                    className="flex size-10 items-center justify-center rounded-full border border-gray-200 bg-white text-[#1E232A] shadow-xs transition-colors hover:border-gray-300 hover:bg-gray-50 disabled:opacity-30 disabled:pointer-events-none cursor-pointer"
+                    disabled={safeCurrentPage === 1}
+                    className="flex size-10 shrink-0 items-center justify-center rounded-full border border-gray-200 bg-white text-[#1E232A] shadow-xs transition-colors hover:border-gray-300 hover:bg-gray-50 disabled:opacity-30 disabled:pointer-events-none cursor-pointer"
                   >
                     <ChevronLeft size={18} />
                   </button>
-                  <div className="flex items-center gap-1.5">
-                    {[...Array(totalPages)].map((_, i) => {
-                      const page = i + 1;
-                      return (
+                  <div className="flex flex-wrap items-center justify-center gap-1.5">
+                    {paginationItems.map((item, idx) =>
+                      item === "ellipsis" ? (
+                        <span
+                          key={`ellipsis-${idx}`}
+                          aria-hidden="true"
+                          className="flex size-10 items-center justify-center text-xs font-bold text-[#626d6b] select-none"
+                        >
+                          ...
+                        </span>
+                      ) : (
                         <button
-                          key={page}
+                          key={item}
+                          type="button"
                           onClick={() => {
-                            setCurrentPage(page);
+                            setCurrentPage(item);
                             window.scrollTo({ top: 380, behavior: "smooth" });
                           }}
-                          aria-label={t("pagination.goToPage", { page })}
-                          className={`flex size-10 items-center justify-center rounded-full text-xs font-bold transition-all cursor-pointer ${
-                            currentPage === page
+                          aria-current={safeCurrentPage === item ? "page" : undefined}
+                          aria-label={t("pagination.goToPage", { page: item })}
+                          className={`flex size-10 shrink-0 items-center justify-center rounded-full px-2 text-xs font-bold transition-all cursor-pointer ${
+                            safeCurrentPage === item
                               ? "bg-[#182321] text-white shadow-md shadow-[#182321]/15"
                               : "border border-[#e1e6e3] bg-white text-[#182321] shadow-xs hover:border-[#0b695d] hover:bg-[#eef3ef]"
                           }`}
                         >
-                          {page}
+                          {item}
                         </button>
-                      );
-                    })}
+                      ),
+                    )}
                   </div>
                   <button
+                    type="button"
                     onClick={() => {
                       setCurrentPage((p) => Math.min(totalPages, p + 1));
                       window.scrollTo({ top: 380, behavior: "smooth" });
                     }}
                     aria-label={t("pagination.next")}
-                    disabled={currentPage === totalPages}
-                    className="flex size-10 items-center justify-center rounded-full border border-gray-200 bg-white text-[#1E232A] shadow-xs transition-colors hover:border-gray-300 hover:bg-gray-50 disabled:opacity-30 disabled:pointer-events-none cursor-pointer"
+                    disabled={safeCurrentPage === totalPages}
+                    className="flex size-10 shrink-0 items-center justify-center rounded-full border border-gray-200 bg-white text-[#1E232A] shadow-xs transition-colors hover:border-gray-300 hover:bg-gray-50 disabled:opacity-30 disabled:pointer-events-none cursor-pointer"
                   >
                     <ChevronRight size={18} />
                   </button>
-                </div>
+                </nav>
               </RevealOnView>
             )}
           </div>

@@ -182,7 +182,7 @@ export function HomeGallerySection() {
                     alt={t("photoAlt", { id: images[safeIndex].id })}
                     fill
                     sizes="(max-width: 880px) 100vw, 58vw"
-                    className="object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]"
+                    className="object-cover object-center"
                   />
                 </motion.div>
               </AnimatePresence>
@@ -213,7 +213,7 @@ export function HomeGallerySection() {
                       alt={t("photoAlt", { id: img.id })}
                       fill
                       sizes="(max-width: 580px) 48vw, 32vw"
-                      className="object-cover object-center transition-transform duration-500 group-hover:scale-[1.04]"
+                      className="object-cover object-center"
                     />
                     <span className={styles.gallerySideShade} aria-hidden="true" />
                     <span className={styles.galleryGlassBtn} aria-hidden="true">
@@ -255,7 +255,7 @@ export function HomeGallerySection() {
                 alt={t("photoAlt", { id: images[modalIndex].id })}
                 fill
                 sizes="690px"
-                className="object-cover"
+                className="object-contain"
               />
             </div>
 

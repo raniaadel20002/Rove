@@ -1,8 +1,9 @@
 "use client";
 
-import Image from "next/image";
 import { motion, type Variants, useReducedMotion } from "framer-motion";
 import { useTranslations } from "next-intl";
+
+import { AppImage } from "@/src/shared/components/app-image";
 
 const containerVariants: Variants = {
   hidden: { opacity: 0 },
@@ -25,13 +26,8 @@ export function DestinationsHero() {
 
   return (
     <section className="relative flex min-h-[360px] w-full items-center overflow-hidden bg-[#182321] sm:min-h-[420px] lg:min-h-[470px]">
-      <motion.div
-        initial={shouldReduceMotion ? false : { scale: 1.04 }}
-        animate={{ scale: 1 }}
-        transition={{ duration: 0.9, ease: "easeOut" }}
-        className="absolute inset-0"
-      >
-        <Image
+      <div className="absolute inset-0">
+        <AppImage
           src="/images/rove/heroes/hero-experiences.webp"
           alt={t("imageAlt")}
           fill
@@ -39,7 +35,7 @@ export function DestinationsHero() {
           className="object-cover object-center"
           sizes="100vw"
         />
-      </motion.div>
+      </div>
 
       <div
         aria-hidden="true"

@@ -80,7 +80,7 @@ export function TripTitle({ trip, averageRating, totalReviews }: TripTitleProps)
       </div>
 
       {/* Main Title Heading */}
-      <h1 className="text-2xl font-extrabold leading-tight tracking-tight text-[var(--color-deep-ocean)] sm:text-3xl lg:text-4xl">
+      <h1 className="text-xl font-extrabold leading-tight tracking-tight text-[var(--color-deep-ocean)] break-words [overflow-wrap:anywhere] sm:text-2xl lg:text-[32px]">
         {trip.name}
       </h1>
 

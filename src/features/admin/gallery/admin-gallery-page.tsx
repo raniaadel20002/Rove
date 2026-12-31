@@ -194,7 +194,7 @@ function GalleryCard({
       >
         <AppImage
           alt={`Gallery image ${galleryImage.id}`}
-          className="object-cover transition duration-300 hover:scale-105"
+          className="object-cover object-center"
           fill
           sizes="(min-width: 1536px) 25vw, (min-width: 1280px) 33vw, (min-width: 640px) 50vw, 100vw"
           src={imageUrl}
@@ -313,7 +313,7 @@ function AddGalleryImagePanel({ onClose }: { onClose: () => void }) {
             {imagePreviewUrl ? (
               <Image
                 alt="Selected gallery preview"
-                className="size-full object-cover"
+                className="size-full object-contain"
                 height={195}
                 unoptimized
                 src={imagePreviewUrl}
@@ -397,7 +397,7 @@ function GalleryDetailPanel({
             <div className="relative aspect-[16/10] overflow-hidden rounded-lg bg-slate-100">
               <AppImage
                 alt={`Gallery image ${galleryImage.id}`}
-                className="object-cover"
+                className="object-contain"
                 fill
                 sizes="(min-width: 1024px) 760px, 100vw"
                 src={imageUrl}

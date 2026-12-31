@@ -3,7 +3,6 @@
 import type { Trip } from "@/src/features/tours/types/trip";
 import { TourCard } from "@/src/features/tours/components/tour-card";
 import {
-  AnimatePresence,
   motion,
   type Variants,
   useReducedMotion,
@@ -45,7 +44,7 @@ export function TripsGrid({ trips, isLoading, error, onResetFilters }: TripsGrid
 
   if (isLoading) {
     return (
-      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-3">
         {[...Array(6)].map((_, i) => (
           <div
             key={i}
@@ -81,30 +80,20 @@ export function TripsGrid({ trips, isLoading, error, onResetFilters }: TripsGrid
   }
 
   return (
-    <div className="relative grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-      <AnimatePresence mode="popLayout">
-        {trips.map((trip, index) => (
-          <motion.div
-            key={trip.id}
-            custom={index}
-            layout={!shouldReduceMotion}
-            variants={cardVariants}
-            initial={shouldReduceMotion ? "show" : "hidden"}
-            whileInView="show"
-            exit={shouldReduceMotion ? undefined : { opacity: 0, y: -8, scale: 0.985 }}
-            transition={{
-              layout: {
-                type: "spring",
-                stiffness: 160,
-                damping: 24,
-              },
-            }}
-            viewport={{ once: true, margin: "-40px" }}
-          >
-            <TourCard trip={trip} />
-          </motion.div>
-        ))}
-      </AnimatePresence>
+    <div className="relative grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-3">
+      {trips.map((trip, index) => (
+        <motion.div
+          key={trip.id}
+          custom={index}
+          variants={cardVariants}
+          initial={shouldReduceMotion ? "show" : "hidden"}
+          whileInView="show"
+          viewport={{ once: true, margin: "-40px" }}
+          className="min-w-0"
+        >
+          <TourCard trip={trip} />
+        </motion.div>
+      ))}
     </div>
   );
 }

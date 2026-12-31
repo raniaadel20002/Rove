@@ -96,7 +96,7 @@ export function CartSummary() {
                     src={primaryImage?.imageUrl}
                     alt={item.trip.name}
                     fill
-                    className="object-cover"
+                    className="object-cover object-center"
                     sizes="48px"
                   />
                 </div>

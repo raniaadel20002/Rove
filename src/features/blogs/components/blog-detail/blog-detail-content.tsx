@@ -1,9 +1,10 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { Check, Copy, ArrowLeft } from "lucide-react";
+
+import { AppImage } from "@/src/shared/components/app-image";
 import { useTranslations } from "next-intl";
 import type { Blog } from "@/src/features/admin/blogs/types";
 import { MobileTableOfContents } from "./mobile-table-of-contents";
@@ -87,11 +88,11 @@ export function BlogDetailContent({ blog }: BlogDetailContentProps) {
 
             {section.imageUrl && (
               <div className="relative mb-5 aspect-[16/9] w-full overflow-hidden rounded-2xl border border-[#dfe9e6] bg-[#f0f6f3] shadow-sm">
-                <Image
+                <AppImage
                   src={section.imageUrl}
                   alt={section.title}
                   fill
-                  className="object-cover"
+                  className="object-cover object-center"
                   sizes="(min-width: 1024px) 820px, 100vw"
                 />
               </div>

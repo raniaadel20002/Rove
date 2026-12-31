@@ -86,7 +86,7 @@ export function HomeDestinationsSection() {
                         ? "(max-width: 880px) 100vw, 45vw"
                         : "(max-width: 880px) 50vw, 28vw"
                     }
-                    className="object-cover"
+                    className="object-cover object-center"
                   />
 
                   <div className={styles.destShade} aria-hidden="true" />

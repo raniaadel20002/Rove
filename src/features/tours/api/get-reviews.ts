@@ -29,28 +29,55 @@ interface ReviewsResponse {
   data: Review[];
 }
 
+const REVIEWS_PAGE_SIZE = 50;
+const MAX_REVIEW_PAGES = 20;
+
 async function fetchTripReviews(
   tripId: number,
   locale: AppLocale,
 ): Promise<Review[]> {
-  const response = await fetch(getApiUrl(`/api/Reviews?TripId=${tripId}`), {
-    headers: {
-      Accept: "application/json, text/plain, */*",
-      ...getLanguageHeaders(locale),
-    },
-  });
+  const allReviews: Review[] = [];
+  const seenIds = new Set<number>();
 
-  if (!response.ok) {
-    throw new Error("Failed to fetch reviews");
+  for (let pageNumber = 1; pageNumber <= MAX_REVIEW_PAGES; pageNumber += 1) {
+    const params = new URLSearchParams({
+      TripId: String(tripId),
+      PageNumber: String(pageNumber),
+      PageSize: String(REVIEWS_PAGE_SIZE),
+    });
+
+    const response = await fetch(getApiUrl(`/api/Reviews?${params}`), {
+      headers: {
+        Accept: "application/json, text/plain, */*",
+        ...getLanguageHeaders(locale),
+      },
+      cache: "no-store",
+    });
+
+    if (!response.ok) {
+      throw new Error("Failed to fetch reviews");
+    }
+
+    const json: ReviewsResponse = await response.json();
+
+    if (!json.success) {
+      throw new Error(json.message || "Failed to load reviews");
+    }
+
+    const page = json.data || [];
+    for (const review of page) {
+      if (!seenIds.has(review.id)) {
+        seenIds.add(review.id);
+        allReviews.push(review);
+      }
+    }
+
+    if (page.length < REVIEWS_PAGE_SIZE) {
+      break;
+    }
   }
 
-  const json: ReviewsResponse = await response.json();
-
-  if (!json.success) {
-    throw new Error(json.message || "Failed to load reviews");
-  }
-
-  return json.data;
+  return allReviews;
 }
 
 export function useTripReviewsQuery(tripId: number) {

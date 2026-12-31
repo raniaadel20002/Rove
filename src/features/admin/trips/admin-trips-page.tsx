@@ -535,7 +535,7 @@ function TripThumb({ trip }: { trip: Trip }) {
     <div className="relative size-16 shrink-0 overflow-hidden rounded-lg bg-slate-100">
       <AppImage
         alt={`${trip.name} trip`}
-        className="size-full object-cover"
+        className="size-full object-cover object-center"
         fill
         src={imageUrl}
         unoptimized
@@ -1263,7 +1263,7 @@ function BasicsStep({
                 <img
                   src={lang.flagUrl}
                   alt={lang.label}
-                  className="h-3.5 w-5 rounded-[2px] object-cover shadow-2xs"
+                  className="h-3.5 w-5 rounded-[2px] object-contain shadow-2xs"
                 />
                 <span>
                   {lang.displayCode} · {lang.label}
@@ -1497,7 +1497,7 @@ function ContentStep({
                   <img
                     src={lang.flagUrl}
                     alt={lang.label}
-                    className="h-3.5 w-5 rounded-[2px] object-cover shadow-2xs"
+                    className="h-3.5 w-5 rounded-[2px] object-contain shadow-2xs"
                   />
                   <span>
                     {lang.displayCode} · {lang.label}
@@ -1631,7 +1631,7 @@ function SimpleListEditor({
                       <img
                         src={lang.flagUrl}
                         alt={lang.label}
-                        className="h-3 w-4 rounded-[2px] object-cover shadow-2xs"
+                        className="h-3 w-4 rounded-[2px] object-contain shadow-2xs"
                       />
                       <span className="text-[11px] font-bold text-[#123739]">
                         {lang.displayCode}
@@ -1787,7 +1787,7 @@ function ImagesStep({
                 <div className="relative aspect-[4/3] bg-slate-100">
                   <Image
                     alt={draft.file.name}
-                    className="object-cover"
+                    className="object-contain"
                     fill
                     src={draft.previewUrl}
                     unoptimized
@@ -1826,7 +1826,7 @@ function ImagesStep({
                 <div className="relative aspect-[4/3] bg-slate-100">
                   <AppImage
                     alt="Trip"
-                    className="object-cover"
+                    className="object-contain"
                     fill
                     src={getTripImageUrl(image.imageUrl)}
                     unoptimized

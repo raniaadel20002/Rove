@@ -164,9 +164,9 @@ export function HomeTourCard({ trip }: HomeTourCardProps) {
               </div>
             )}
 
-            <h3 className="line-clamp-2">{trip.name}</h3>
+            <h3 className="line-clamp-2 break-words [overflow-wrap:anywhere]">{trip.name}</h3>
 
-            <p className="truncate">
+            <p className="max-w-full truncate">
               {cleanDescription || tTours("defaultDescription")}
             </p>
 

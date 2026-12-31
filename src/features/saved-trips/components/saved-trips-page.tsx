@@ -1,8 +1,8 @@
 "use client";
 
-import Image from "next/image";
 import { Link } from "@/src/i18n/navigation";
 import { useTranslations } from "next-intl";
+import { AppImage } from "@/src/shared/components/app-image";
 import { useSyncExternalStore } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Heart, Compass, Trash2, ArrowRight } from "lucide-react";
@@ -51,7 +51,7 @@ export function SavedTripsPage() {
     <div className="min-h-screen bg-white">
       {/* ─── Hero Header Section (Full-Width Red Sea Cover) ─── */}
       <section className="relative flex min-h-[360px] w-full items-center overflow-hidden bg-[#182321] sm:min-h-[420px] lg:min-h-[470px]">
-        <Image
+        <AppImage
           src="/images/rove/hero.webp"
           alt={tHomeHero("imageAlt")}
           fill

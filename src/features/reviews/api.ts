@@ -41,6 +41,48 @@ export async function getPublicReviews(params: {
   }
 }
 
+const PUBLIC_REVIEWS_PAGE_SIZE = 50;
+const MAX_PUBLIC_REVIEW_PAGES = 20;
+
+export async function getAllPublicReviews(): Promise<
+  ApiResponse<ReviewProjectPublic[]>
+> {
+  const allReviews: ReviewProjectPublic[] = [];
+  const seenIds = new Set<number>();
+
+  for (let pageNumber = 1; pageNumber <= MAX_PUBLIC_REVIEW_PAGES; pageNumber += 1) {
+    const response = await getPublicReviews({
+      pageNumber,
+      pageSize: PUBLIC_REVIEWS_PAGE_SIZE,
+    });
+
+    if (!response.success) {
+      if (pageNumber === 1) {
+        return response;
+      }
+      break;
+    }
+
+    const page = response.data || [];
+    for (const review of page) {
+      if (!seenIds.has(review.id)) {
+        seenIds.add(review.id);
+        allReviews.push(review);
+      }
+    }
+
+    if (page.length < PUBLIC_REVIEWS_PAGE_SIZE) {
+      break;
+    }
+  }
+
+  return {
+    success: true,
+    message: null,
+    data: allReviews,
+  };
+}
+
 export async function submitReview(values: SubmitReviewFormValues) {
   try {
     const url = `${API_BASE_URL}api/ReviewsProject`;

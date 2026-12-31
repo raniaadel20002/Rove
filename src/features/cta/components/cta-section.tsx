@@ -17,7 +17,7 @@ export function CtaSection() {
           alt=""
           fill
           sizes="(max-width: 1440px) 100vw, 1330px"
-          className="z-0 object-cover object-[center_48%]"
+          className="z-0 object-cover"
         />
 
         <div className={styles.finalCtaShade} aria-hidden="true" />

@@ -419,7 +419,7 @@ function FaqFormFields({
               <img
                 src={lang.flagUrl}
                 alt={lang.label}
-                className="h-3.5 w-5 rounded-[2px] object-cover shadow-2xs"
+                className="h-3.5 w-5 rounded-[2px] object-contain shadow-2xs"
               />
               <span>
                 {lang.displayCode} · {lang.label}

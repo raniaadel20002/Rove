@@ -1,7 +1,9 @@
 "use client";
 
 import Image, { type ImageProps } from "next/image";
-import { useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
+
+import { computeAutoObjectPosition } from "@/src/shared/utils/smart-object-position";
 
 export interface AppImageProps extends Omit<ImageProps, "onError" | "src"> {
   src?: ImageProps["src"] | null;
@@ -81,10 +83,52 @@ function AppImageWithFallback({
   width,
   height,
   unoptimized,
+  style,
+  onLoad,
   onError,
   ...rest
 }: AppImageProps) {
   const [hasError, setHasError] = useState(false);
+  const imgRef = useRef<HTMLImageElement | null>(null);
+  const hasExplicitPosition = Boolean(style?.objectPosition);
+
+  const applyObjectPosition = useCallback(
+    (img: HTMLImageElement | null) => {
+      if (!img || hasExplicitPosition || !img.complete || !img.naturalWidth) {
+        return;
+      }
+
+      const nextPosition = computeAutoObjectPosition(img);
+      if (nextPosition && img.style.objectPosition !== nextPosition) {
+        img.style.objectPosition = nextPosition;
+      }
+    },
+    [hasExplicitPosition],
+  );
+
+  useEffect(() => {
+    const img = imgRef.current;
+    if (!img || hasExplicitPosition) {
+      return;
+    }
+
+    const frameId = window.requestAnimationFrame(() => {
+      applyObjectPosition(imgRef.current);
+    });
+
+    if (typeof ResizeObserver === "undefined") {
+      return () => window.cancelAnimationFrame(frameId);
+    }
+
+    const observer = new ResizeObserver(() => {
+      applyObjectPosition(imgRef.current);
+    });
+    observer.observe(img);
+    return () => {
+      window.cancelAnimationFrame(frameId);
+      observer.disconnect();
+    };
+  }, [applyObjectPosition, hasExplicitPosition]);
 
   if (!src || (typeof src === "string" && !src.trim()) || hasError) {
     return (
@@ -104,12 +148,18 @@ function AppImageWithFallback({
 
   return (
     <Image
+      ref={imgRef}
       src={src}
       alt={alt || ""}
       className={className}
       fill={fill}
       width={width}
       height={height}
+      style={style}
+      onLoad={(event) => {
+        applyObjectPosition(event.currentTarget);
+        onLoad?.(event);
+      }}
       onError={(event) => {
         setHasError(true);
         onError?.(event);

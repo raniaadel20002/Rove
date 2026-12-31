@@ -249,7 +249,7 @@ function HeroImageCard({
       <div className="relative aspect-[4/3] overflow-hidden bg-slate-100">
         <AppImage
           alt={image.title || "Hero image"}
-          className="object-cover"
+          className="object-cover object-center"
           fill
           sizes="(min-width: 1536px) 25vw, (min-width: 1280px) 33vw, (min-width: 640px) 50vw, 100vw"
           src={getHeroImageUrl(image.imageUrl)}
@@ -503,7 +503,7 @@ function HeroImageForm({
                 <img
                   src={language.flagUrl}
                   alt={language.label}
-                  className="h-3.5 w-5 rounded-[2px] object-cover shadow-2xs"
+                  className="h-3.5 w-5 rounded-[2px] object-contain shadow-2xs"
                 />
                 <span>
                   {language.displayCode} · {language.label}
@@ -587,7 +587,7 @@ function HeroImageForm({
           {previewUrl ? (
             <AppImage
               alt={translations.title[activeLanguage] || "Hero image preview"}
-              className="object-cover"
+              className="object-contain"
               fill
               sizes="260px"
               src={previewUrl}

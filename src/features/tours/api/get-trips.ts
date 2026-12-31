@@ -83,6 +83,66 @@ export function useTripsInfiniteQuery(options: UseTripsQueryOptions = {}) {
   });
 }
 
+const ALL_TRIPS_PAGE_SIZE = 50;
+const MAX_ALL_TRIPS_PAGES = 40;
+
+export async function fetchAllTrips({
+  options,
+  locale,
+}: {
+  options: Omit<UseTripsQueryOptions, "pageNumber" | "pageSize">;
+  locale: AppLocale;
+}): Promise<Trip[]> {
+  const allTrips: Trip[] = [];
+  const seenIds = new Set<number>();
+
+  for (let pageNumber = 1; pageNumber <= MAX_ALL_TRIPS_PAGES; pageNumber += 1) {
+    const page = await fetchTrips({
+      options: {
+        ...options,
+        pageNumber,
+        pageSize: ALL_TRIPS_PAGE_SIZE,
+      },
+      locale,
+    });
+
+    for (const trip of page) {
+      if (!seenIds.has(trip.id)) {
+        seenIds.add(trip.id);
+        allTrips.push(trip);
+      }
+    }
+
+    if (page.length < ALL_TRIPS_PAGE_SIZE) {
+      break;
+    }
+  }
+
+  return allTrips;
+}
+
+export function useAllTripsQuery(
+  options: Omit<UseTripsQueryOptions, "pageNumber" | "pageSize"> = {},
+) {
+  const locale = useLocale() as AppLocale;
+
+  return useQuery({
+    queryKey: [
+      "trips",
+      "all",
+      locale,
+      options.typeId,
+      options.minPrice,
+      options.maxPrice,
+      options.destinationId,
+      options.searchItem,
+    ],
+    queryFn: () => fetchAllTrips({ options, locale }),
+    placeholderData: keepPreviousData,
+    staleTime: 1000 * 60 * 5,
+  });
+}
+
 export function useTripsQuery(options: UseTripsQueryOptions = {}) {
   const locale = useLocale() as AppLocale;
 

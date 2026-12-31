@@ -21,7 +21,7 @@ export function HomeAboutSection() {
           alt={t("imageAlt")}
           fill
           sizes="(max-width: 580px) 100vw, 52vw"
-          className="object-cover"
+          className="object-cover object-center"
         />
       </div>
 

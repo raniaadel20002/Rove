@@ -25,7 +25,7 @@ import type { Destination } from "@/src/features/categories/types/destination";
 import type { TripType } from "@/src/features/categories/types/trip-type";
 import type { GalleryImage, GalleryResponse } from "@/src/features/gallery/types/gallery";
 import type { Question } from "@/src/features/faq/api/get-questions";
-import { getPublicReviews } from "@/src/features/reviews/api";
+import { getAllPublicReviews } from "@/src/features/reviews/api";
 import type {
   ApiDestination,
   ApiDestinationsResponse,
@@ -246,8 +246,8 @@ export default async function Home({
       queryFn: () => getInitialQuestions(locale),
     }),
     queryClient.prefetchQuery({
-      queryKey: ["public", "reviews-project", { pageNumber: 1, pageSize: 50 }],
-      queryFn: () => getPublicReviews({ pageNumber: 1, pageSize: 50 }),
+      queryKey: ["public", "reviews-project", "all"],
+      queryFn: () => getAllPublicReviews(),
     }),
   ]);
 

@@ -78,8 +78,8 @@ export function LanguageSwitcher({ variant = "light" }: LanguageSwitcherProps) {
           height={14}
           className={
             isDark
-              ? "h-3 w-[17px] shrink-0 rounded-[2px] object-cover"
-              : "h-3.5 w-5 shrink-0 rounded-[2px] object-cover"
+              ? "h-3 w-[17px] shrink-0 rounded-[2px] object-contain"
+              : "h-3.5 w-5 shrink-0 rounded-[2px] object-contain"
           }
         />
         <span className="uppercase tracking-wider">
@@ -122,7 +122,7 @@ export function LanguageSwitcher({ variant = "light" }: LanguageSwitcherProps) {
                     alt=""
                     width={20}
                     height={14}
-                    className="h-3.5 w-5 rounded-[2px] object-cover"
+                    className="h-3.5 w-5 rounded-[2px] object-contain"
                   />
                   {localeT(LANGUAGE_INFO[language].labelKey)}
                 </span>

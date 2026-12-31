@@ -1,15 +1,41 @@
 "use client";
 
 import { useEffect, useState, type FormEvent } from "react";
-import { MessageSquarePlus, Send, Star, X } from "lucide-react";
+import {
+  ChevronLeft,
+  ChevronRight,
+  MessageSquarePlus,
+  Send,
+  Star,
+  X,
+} from "lucide-react";
 import { toast } from "sonner";
 import { useLocale, useTranslations } from "next-intl";
 
 import {
-  usePublicReviewsQuery,
+  useAllPublicReviewsQuery,
   useSubmitReviewMutation,
 } from "@/src/features/reviews/hooks";
+import { getPaginationItems } from "@/src/shared/utils/pagination";
 import styles from "@/src/features/home/styles/rove-home.module.css";
+
+const HOME_REVIEWS_PER_PAGE = 6;
+
+function getReviewsGridClass(count: number): string {
+  if (count === 1) {
+    return `${styles.reviews} ${styles.reviewsSingle}`;
+  }
+  if (count === 2 || count === 4) {
+    return `${styles.reviews} ${styles.reviewsTwoCols}`;
+  }
+  if (count === 5) {
+    return `${styles.reviews} ${styles.reviewsFive}`;
+  }
+  if (count === 6) {
+    return `${styles.reviews} ${styles.reviewsEvenCols}`;
+  }
+  return styles.reviews;
+}
 
 function getInitials(firstName?: string | null, lastName?: string | null) {
   const f = (firstName || "").trim().charAt(0).toUpperCase();
@@ -22,15 +48,22 @@ export function HomeReviewsSection() {
   const t = useTranslations("RoveHome.reviews");
   const tForm = useTranslations("TripsPage.single.reviewForm");
   const tModal = useTranslations("TripsPage.bookingModal");
-  const { data: reviewsResponse, isLoading } = usePublicReviewsQuery({
-    pageNumber: 1,
-    pageSize: 50,
-  });
+  const { data: reviewsResponse, isLoading } = useAllPublicReviewsQuery();
   const submitReview = useSubmitReviewMutation();
 
   const reviews = reviewsResponse?.data ?? [];
   const [expanded, setExpanded] = useState(false);
-  const visibleReviews = expanded ? reviews : reviews.slice(0, 3);
+  const [currentPage, setCurrentPage] = useState(1);
+
+  const totalPages = Math.ceil(reviews.length / HOME_REVIEWS_PER_PAGE);
+  const safeCurrentPage = totalPages > 0 ? Math.min(currentPage, totalPages) : 1;
+  const visibleReviews = expanded
+    ? reviews.slice(
+        (safeCurrentPage - 1) * HOME_REVIEWS_PER_PAGE,
+        safeCurrentPage * HOME_REVIEWS_PER_PAGE,
+      )
+    : reviews.slice(0, 3);
+  const paginationItems = getPaginationItems(safeCurrentPage, totalPages);
 
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [rating, setRating] = useState(5);
@@ -137,7 +170,7 @@ export function HomeReviewsSection() {
 
         {!isLoading && visibleReviews.length > 0 && (
           <>
-            <div className={styles.reviews}>
+            <div className={getReviewsGridClass(visibleReviews.length)}>
               {visibleReviews.map((review, index) => {
                 const fullName =
                   `${review.firstName || ""} ${review.lastName || ""}`.trim() ||
@@ -176,7 +209,11 @@ export function HomeReviewsSection() {
                       ))}
                     </div>
 
-                    <blockquote>“{review.comment}”</blockquote>
+                    <blockquote>
+                      <p className="line-clamp-6 break-words [overflow-wrap:anywhere]">
+                        “{review.comment}”
+                      </p>
+                    </blockquote>
 
                     <div className={styles.reviewMeta}>
                       <span
@@ -185,9 +222,9 @@ export function HomeReviewsSection() {
                       >
                         {initials}
                       </span>
-                      <div className="min-w-0">
+                      <div className="min-w-0 flex-1">
                         <b className="truncate">{fullName}</b>
-                        <small className="truncate block">
+                        <small className="block truncate">
                           {formattedDate || t("verifiedGuest")}
                         </small>
                       </div>
@@ -198,10 +235,71 @@ export function HomeReviewsSection() {
             </div>
 
             {reviews.length > 3 && (
-              <div className="mt-[22px] flex justify-center">
+              <div className="mt-6 flex flex-col items-center gap-4">
+                {expanded && totalPages > 1 && (
+                  <nav
+                    aria-label="Reviews pagination"
+                    className="flex flex-wrap items-center justify-center gap-2"
+                  >
+                    <button
+                      type="button"
+                      onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
+                      disabled={safeCurrentPage === 1}
+                      aria-label="Previous reviews page"
+                      className="grid size-10 shrink-0 place-items-center rounded-full border border-[#cad4ce] bg-white text-[#182321] transition hover:border-[#182321] disabled:pointer-events-none disabled:opacity-35 cursor-pointer"
+                    >
+                      <ChevronLeft size={16} />
+                    </button>
+
+                    <div className="flex flex-wrap items-center justify-center gap-1.5">
+                      {paginationItems.map((item, idx) =>
+                        item === "ellipsis" ? (
+                          <span
+                            key={`rev-ellipsis-${idx}`}
+                            aria-hidden="true"
+                            className="grid size-10 place-items-center text-xs font-bold text-[#626d6b] select-none"
+                          >
+                            ...
+                          </span>
+                        ) : (
+                          <button
+                            key={item}
+                            type="button"
+                            onClick={() => setCurrentPage(item)}
+                            aria-current={safeCurrentPage === item ? "page" : undefined}
+                            aria-label={`Reviews page ${item}`}
+                            className={`grid size-10 shrink-0 place-items-center rounded-full px-2 text-xs font-bold transition cursor-pointer ${
+                              safeCurrentPage === item
+                                ? "bg-[#182321] text-white"
+                                : "border border-[#cad4ce] bg-white text-[#182321] hover:border-[#182321]"
+                            }`}
+                          >
+                            {item}
+                          </button>
+                        ),
+                      )}
+                    </div>
+
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setCurrentPage((p) => Math.min(totalPages, p + 1))
+                      }
+                      disabled={safeCurrentPage === totalPages}
+                      aria-label="Next reviews page"
+                      className="grid size-10 shrink-0 place-items-center rounded-full border border-[#cad4ce] bg-white text-[#182321] transition hover:border-[#182321] disabled:pointer-events-none disabled:opacity-35 cursor-pointer"
+                    >
+                      <ChevronRight size={16} />
+                    </button>
+                  </nav>
+                )}
+
                 <button
                   type="button"
-                  onClick={() => setExpanded((prev) => !prev)}
+                  onClick={() => {
+                    setExpanded((prev) => !prev);
+                    setCurrentPage(1);
+                  }}
                   className={`${styles.btn} ${styles.outline}`}
                 >
                   {expanded ? t("showFewer") : t("seeAll")}
